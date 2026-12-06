@@ -1,0 +1,1088 @@
+{
+  "generated_utc": "2026-11-18 06:31",
+  "what": "Frozen models (trained on Indian Ocean only) scored on past storms of every other basin, using the same ERA5 + GridSat inputs they were trained on (SETCD). No refitting.",
+  "phase_model_used": "outputs/frozen_v2/phase_classifier_m4_full.joblib",
+  "min_storms_for_tested": 20,
+  "basins": {
+    "WP": {
+      "storms": 1185,
+      "rows": 41354,
+      "forecast": {
+        "+6h": {
+          "n": 31543,
+          "storms": 1087,
+          "persistence_track_km": 114.06436405235257,
+          "const_velocity_track_km": 33.82745343302684,
+          "m3_track_km": 37.16207605394708,
+          "m4_track_km": 34.902562176002625,
+          "m4_track_median_km": 27.571324973056075,
+          "m4_track_skill_vs_cv_pct": -3.1782136515370096,
+          "persistence_wind_mae_kt": 3.8680531338173285,
+          "m4_wind_mae_kt": 4.240141586326541,
+          "map_wind_mae_kt": 3.2597613357921436,
+          "map_wind_bias_kt": -1.07257928299568,
+          "map_wind_skill_vs_persistence_pct": 15.726045557830027,
+          "cqr80_coverage_disp_north_pct": 81.34292870050407,
+          "cqr80_coverage_disp_east_pct": 83.99010874044954,
+          "cqr80_coverage_delta_wind_pct": 85.80033604920267,
+          "map_circle_hit_pct": 63.63694005009035
+        },
+        "+12h": {
+          "n": 30451,
+          "storms": 1086,
+          "persistence_track_km": 224.27565980062045,
+          "const_velocity_track_km": 77.04810185299768,
+          "m3_track_km": 90.19641126745617,
+          "m4_track_km": 76.85721205575504,
+          "m4_track_median_km": 61.80830608332617,
+          "m4_track_skill_vs_cv_pct": 0.24775405578042475,
+          "persistence_wind_mae_kt": 7.452464615283571,
+          "m4_wind_mae_kt": 7.715522640917011,
+          "map_wind_mae_kt": 6.585895183127527,
+          "map_wind_bias_kt": -3.272172095663467,
+          "map_wind_skill_vs_persistence_pct": 11.627957687700741,
+          "cqr80_coverage_disp_north_pct": 76.5163705625431,
+          "cqr80_coverage_disp_east_pct": 79.56388952743752,
+          "cqr80_coverage_delta_wind_pct": 78.7494663557847,
+          "map_circle_hit_pct": 56.086828018784274
+        },
+        "+24h": {
+          "n": 28279,
+          "storms": 1082,
+          "persistence_track_km": 434.6510488853187,
+          "const_velocity_track_km": 187.45536015011638,
+          "m3_track_km": 197.49964684519585,
+          "m4_track_km": 178.1528218524619,
+          "m4_track_median_km": 147.38576994911853,
+          "m4_track_skill_vs_cv_pct": 4.962535235164733,
+          "persistence_wind_mae_kt": 13.811662364298597,
+          "m4_wind_mae_kt": 13.446918874165126,
+          "map_wind_mae_kt": 11.65939045359729,
+          "map_wind_bias_kt": -6.350391728652343,
+          "map_wind_skill_vs_persistence_pct": 15.58300408692771,
+          "cqr80_coverage_disp_north_pct": 71.9898157643481,
+          "cqr80_coverage_disp_east_pct": 73.88875137027476,
+          "cqr80_coverage_delta_wind_pct": 81.81689592984193,
+          "map_circle_hit_pct": 48.90201209377983
+        }
+      },
+      "ri_alerts": {
+        "n": 28279,
+        "events": 1870,
+        "roc_auc": 0.8406772687078198,
+        "pr_auc": 0.26663888668001223,
+        "base_rate": 0.06612680787863785,
+        "brier_skill": 0.12201537081827918,
+        "L1_on_RI": {
+          "events": 1870,
+          "alerts": 4075,
+          "pod": 0.5711229946524065,
+          "far": 0.7379141104294479,
+          "pss": 0.45726029632986487
+        },
+        "B2_on_RI": {
+          "events": 1870,
+          "alerts": 6085,
+          "pod": 0.667379679144385,
+          "far": 0.7949055053410025,
+          "pss": 0.48422242214866384
+        },
+        "L2_on_hurricane_onset": {
+          "events": 2337,
+          "alerts": 3996,
+          "pod": 0.8386820710312366,
+          "far": 0.5095095095095095,
+          "pss": 0.720502363578253
+        },
+        "B1_on_hurricane_onset": {
+          "events": 2337,
+          "alerts": 3472,
+          "pod": 0.6465554129225503,
+          "far": 0.5648041474654378,
+          "pss": 0.5327290836910666
+        }
+      },
+      "phase": {
+        "n": 37293,
+        "phase_m2_accuracy_pct": 77.84838977824256,
+        "phase_m2_macro_f1": 0.742508376493217,
+        "phase_m4_accuracy_pct": 79.67446973962942,
+        "phase_m4_macro_f1": 0.7505392580714811
+      },
+      "intensity": {
+        "n": 31747,
+        "storms": 1063,
+        "fusion_mae_kt": 9.476656932051577,
+        "fusion_bias_kt": -2.5927162967667106,
+        "fusion_stage_acc_pct": 71.96585504142124,
+        "cnn_mae_kt": 11.59956476634088,
+        "cnn_bias_kt": -5.554122623325006,
+        "cnn_stage_acc_pct": 65.99993700192144,
+        "era5_only_mae_kt": 13.4418392766718,
+        "era5_only_bias_kt": 0.6908657557128356,
+        "era5_only_stage_acc_pct": 62.604340567612695
+      },
+      "status": "tested_weaker",
+      "summary": "Tested; skill is clearly lower than in the Indian Ocean for track and wind."
+    },
+    "EP": {
+      "storms": 786,
+      "rows": 22000,
+      "forecast": {
+        "+6h": {
+          "n": 21019,
+          "storms": 785,
+          "persistence_track_km": 100.85007702261149,
+          "const_velocity_track_km": 25.521312723703517,
+          "m3_track_km": 32.161613740640625,
+          "m4_track_km": 27.842762250930758,
+          "m4_track_median_km": 22.950092269253513,
+          "m4_track_skill_vs_cv_pct": -9.09612116100571,
+          "persistence_wind_mae_kt": 3.5303297016984634,
+          "m4_wind_mae_kt": 3.5011407433519666,
+          "map_wind_mae_kt": 2.857516043007103,
+          "map_wind_bias_kt": -0.6930597348360588,
+          "map_wind_skill_vs_persistence_pct": 19.05809699212131,
+          "cqr80_coverage_disp_north_pct": 87.5731481040963,
+          "cqr80_coverage_disp_east_pct": 85.99838241590942,
+          "cqr80_coverage_delta_wind_pct": 85.21337837194919,
+          "map_circle_hit_pct": 69.64175269993815
+        },
+        "+12h": {
+          "n": 20233,
+          "storms": 785,
+          "persistence_track_km": 200.04685650334596,
+          "const_velocity_track_km": 58.55414063510045,
+          "m3_track_km": 75.87576840573317,
+          "m4_track_km": 65.27091104612433,
+          "m4_track_median_km": 55.721972927298864,
+          "m4_track_skill_vs_cv_pct": -11.471042590961499,
+          "persistence_wind_mae_kt": 6.8726338160430975,
+          "m4_wind_mae_kt": 7.802649983729901,
+          "map_wind_mae_kt": 5.66347815842096,
+          "map_wind_bias_kt": -2.718810051754415,
+          "map_wind_skill_vs_persistence_pct": 17.59377394441635,
+          "cqr80_coverage_disp_north_pct": 85.69663421143676,
+          "cqr80_coverage_disp_east_pct": 81.35224633025256,
+          "cqr80_coverage_delta_wind_pct": 82.37038501458014,
+          "map_circle_hit_pct": 61.65175703059359
+        },
+        "+24h": {
+          "n": 18664,
+          "storms": 775,
+          "persistence_track_km": 394.41203526934135,
+          "const_velocity_track_km": 143.47927994937174,
+          "m3_track_km": 173.60339802440663,
+          "m4_track_km": 153.8668937041153,
+          "m4_track_median_km": 135.08668395021016,
+          "m4_track_skill_vs_cv_pct": -7.239800588913581,
+          "persistence_wind_mae_kt": 12.907951135876553,
+          "m4_wind_mae_kt": 13.043789449020013,
+          "map_wind_mae_kt": 10.196259138138817,
+          "map_wind_bias_kt": -5.7621007801893445,
+          "map_wind_skill_vs_persistence_pct": 21.007919608564507,
+          "cqr80_coverage_disp_north_pct": 83.22438919845693,
+          "cqr80_coverage_disp_east_pct": 56.64380625803687,
+          "cqr80_coverage_delta_wind_pct": 71.72631804543506,
+          "map_circle_hit_pct": 53.64337762537505
+        }
+      },
+      "ri_alerts": {
+        "n": 18664,
+        "events": 1066,
+        "roc_auc": 0.8406113382319798,
+        "pr_auc": 0.24242813564308674,
+        "base_rate": 0.057115302186026576,
+        "brier_skill": 0.11650019826721603,
+        "L1_on_RI": {
+          "events": 1066,
+          "alerts": 2718,
+          "pod": 0.5787992495309568,
+          "far": 0.7729948491537896,
+          "pss": 0.45941068264835655
+        },
+        "B2_on_RI": {
+          "events": 1066,
+          "alerts": 3658,
+          "pod": 0.6275797373358349,
+          "far": 0.8171131765992345,
+          "pss": 0.45773089087600993
+        },
+        "L2_on_hurricane_onset": {
+          "events": 1481,
+          "alerts": 1890,
+          "pod": 0.7029034436191762,
+          "far": 0.4492063492063492,
+          "pss": 0.6328481585296474
+        },
+        "B1_on_hurricane_onset": {
+          "events": 1481,
+          "alerts": 2559,
+          "pod": 0.6049966239027684,
+          "far": 0.6498632278233685,
+          "pss": 0.4677740807886501
+        }
+      },
+      "phase": {
+        "n": 20670,
+        "phase_m2_accuracy_pct": 73.74455732946299,
+        "phase_m2_macro_f1": 0.6605227169603753,
+        "phase_m4_accuracy_pct": 75.69908079342042,
+        "phase_m4_macro_f1": 0.7120574481103232
+      },
+      "intensity": {
+        "n": 21230,
+        "storms": 784,
+        "fusion_mae_kt": 10.454350551006875,
+        "fusion_bias_kt": -7.918421593017865,
+        "fusion_stage_acc_pct": 62.74140367404616,
+        "cnn_mae_kt": 10.701771730934176,
+        "cnn_bias_kt": -6.971559979227203,
+        "cnn_stage_acc_pct": 62.077249175694774,
+        "era5_only_mae_kt": 13.817945402932676,
+        "era5_only_bias_kt": -6.715638079755893,
+        "era5_only_stage_acc_pct": 57.2538860103627
+      },
+      "status": "tested_weaker",
+      "summary": "Tested; skill is clearly lower than in the Indian Ocean for track (no better than straight-line extrapolation)."
+    },
+    "NA": {
+      "storms": 607,
+      "rows": 16825,
+      "forecast": {
+        "+6h": {
+          "n": 16201,
+          "storms": 607,
+          "persistence_track_km": 135.1041255352296,
+          "const_velocity_track_km": 38.820925079005505,
+          "m3_track_km": 50.478045082434654,
+          "m4_track_km": 43.24002539818884,
+          "m4_track_median_km": 31.111716257953304,
+          "m4_track_skill_vs_cv_pct": -11.383294731359195,
+          "persistence_wind_mae_kt": 3.342077649527807,
+          "m4_wind_mae_kt": 5.1568692599305175,
+          "map_wind_mae_kt": 3.119375784411105,
+          "map_wind_bias_kt": -0.8661757460385209,
+          "map_wind_skill_vs_persistence_pct": 6.663575430336477,
+          "cqr80_coverage_disp_north_pct": 74.7978519844454,
+          "cqr80_coverage_disp_east_pct": 80.29134004073822,
+          "cqr80_coverage_delta_wind_pct": 86.66131720264181,
+          "map_circle_hit_pct": 59.00870316647121
+        },
+        "+12h": {
+          "n": 15594,
+          "storms": 606,
+          "persistence_track_km": 265.86041987129886,
+          "const_velocity_track_km": 91.76796423673976,
+          "m3_track_km": 122.635260029277,
+          "m4_track_km": 104.89288729025762,
+          "m4_track_median_km": 79.0589798823554,
+          "m4_track_skill_vs_cv_pct": -14.302292921807268,
+          "persistence_wind_mae_kt": 6.38931640374503,
+          "m4_wind_mae_kt": 11.786661929656159,
+          "map_wind_mae_kt": 7.92266194846178,
+          "map_wind_bias_kt": -5.7962599346845876,
+          "map_wind_skill_vs_persistence_pct": -23.99858526051386,
+          "cqr80_coverage_disp_north_pct": 68.81492881877645,
+          "cqr80_coverage_disp_east_pct": 74.22726689752469,
+          "cqr80_coverage_delta_wind_pct": 72.00205207130948,
+          "map_circle_hit_pct": 47.94151596767988
+        },
+        "+24h": {
+          "n": 14384,
+          "storms": 598,
+          "persistence_track_km": 515.7719705564783,
+          "const_velocity_track_km": 229.5267041636953,
+          "m3_track_km": 290.9111964292836,
+          "m4_track_km": 264.53885957528485,
+          "m4_track_median_km": 207.0589030834517,
+          "m4_track_skill_vs_cv_pct": -15.254066205132855,
+          "persistence_wind_mae_kt": 11.41928531701891,
+          "m4_wind_mae_kt": 17.654553376985017,
+          "map_wind_mae_kt": 15.41405402310252,
+          "map_wind_bias_kt": -12.962909507764204,
+          "map_wind_skill_vs_persistence_pct": -34.982650798031514,
+          "cqr80_coverage_disp_north_pct": 59.10038932146829,
+          "cqr80_coverage_disp_east_pct": 51.84232480533927,
+          "cqr80_coverage_delta_wind_pct": 57.66129032258065,
+          "map_circle_hit_pct": 33.62764182424917
+        }
+      },
+      "ri_alerts": {
+        "n": 14384,
+        "events": 629,
+        "roc_auc": 0.8158960551416772,
+        "pr_auc": 0.1976696157728864,
+        "base_rate": 0.04372914349276975,
+        "brier_skill": 0.08841238970894638,
+        "L1_on_RI": {
+          "events": 629,
+          "alerts": 1382,
+          "pod": 0.4626391096979332,
+          "far": 0.7894356005788712,
+          "pss": 0.38332249755689357
+        },
+        "B2_on_RI": {
+          "events": 629,
+          "alerts": 2664,
+          "pod": 0.5421303656597775,
+          "far": 0.871996996996997,
+          "pss": 0.37324632349329256
+        },
+        "L2_on_hurricane_onset": {
+          "events": 1037,
+          "alerts": 986,
+          "pod": 0.49469623915139826,
+          "far": 0.47971602434077076,
+          "pss": 0.44576689188751084
+        },
+        "B1_on_hurricane_onset": {
+          "events": 1037,
+          "alerts": 2521,
+          "pod": 0.6528447444551592,
+          "far": 0.7314557715192384,
+          "pss": 0.4620927014221603
+        }
+      },
+      "phase": {
+        "n": 15612,
+        "phase_m2_accuracy_pct": 65.60338201383551,
+        "phase_m2_macro_f1": 0.6036594222964395,
+        "phase_m4_accuracy_pct": 66.86523187291826,
+        "phase_m4_macro_f1": 0.6314885334454544
+      },
+      "intensity": {
+        "n": 16470,
+        "storms": 607,
+        "fusion_mae_kt": 9.987054649844051,
+        "fusion_bias_kt": -6.707637866888179,
+        "fusion_stage_acc_pct": 61.51791135397693,
+        "cnn_mae_kt": 11.997632742362379,
+        "cnn_bias_kt": -8.939581872422405,
+        "cnn_stage_acc_pct": 56.029143897996356,
+        "era5_only_mae_kt": 12.037009735179604,
+        "era5_only_bias_kt": -0.6818532811240663,
+        "era5_only_stage_acc_pct": 59.65391621129326
+      },
+      "status": "tested_weaker",
+      "summary": "Tested; skill is clearly lower than in the Indian Ocean for track (no better than straight-line extrapolation) and wind."
+    },
+    "SP": {
+      "storms": 434,
+      "rows": 14367,
+      "forecast": {
+        "+6h": {
+          "n": 10490,
+          "storms": 388,
+          "persistence_track_km": 99.31882824995772,
+          "const_velocity_track_km": 32.86655280888776,
+          "m3_track_km": 34.15565080109956,
+          "m4_track_km": 31.500507875821384,
+          "m4_track_median_km": 25.648364767085287,
+          "m4_track_skill_vs_cv_pct": 4.156337724280512,
+          "persistence_wind_mae_kt": 3.6702573879885607,
+          "m4_wind_mae_kt": 3.350023725794337,
+          "map_wind_mae_kt": 2.962398204681977,
+          "map_wind_bias_kt": -0.603212405856705,
+          "map_wind_skill_vs_persistence_pct": 19.286363556494802,
+          "cqr80_coverage_disp_north_pct": 83.24118207816969,
+          "cqr80_coverage_disp_east_pct": 82.48808388941849,
+          "cqr80_coverage_delta_wind_pct": 84.8236415633937,
+          "map_circle_hit_pct": 63.908484270734036
+        },
+        "+12h": {
+          "n": 10102,
+          "storms": 388,
+          "persistence_track_km": 194.19472349132258,
+          "const_velocity_track_km": 75.02969956983739,
+          "m3_track_km": 77.65826536223483,
+          "m4_track_km": 68.79176722840131,
+          "m4_track_median_km": 58.053115613886234,
+          "m4_track_skill_vs_cv_pct": 8.313950845064799,
+          "persistence_wind_mae_kt": 7.096218570580083,
+          "m4_wind_mae_kt": 6.369870847209269,
+          "map_wind_mae_kt": 5.5039692356919305,
+          "map_wind_bias_kt": -1.9397421516365563,
+          "map_wind_skill_vs_persistence_pct": 22.437997351003148,
+          "cqr80_coverage_disp_north_pct": 81.88477529202139,
+          "cqr80_coverage_disp_east_pct": 81.0829538705207,
+          "cqr80_coverage_delta_wind_pct": 81.28093446842209,
+          "map_circle_hit_pct": 61.30469214017026
+        },
+        "+24h": {
+          "n": 9329,
+          "storms": 387,
+          "persistence_track_km": 372.527726837738,
+          "const_velocity_track_km": 185.40807378883343,
+          "m3_track_km": 188.54307865644438,
+          "m4_track_km": 164.67530815576526,
+          "m4_track_median_km": 141.87237439345142,
+          "m4_track_skill_vs_cv_pct": 11.18223452161059,
+          "persistence_wind_mae_kt": 13.17740379461893,
+          "m4_wind_mae_kt": 10.937599587821717,
+          "map_wind_mae_kt": 9.799785949247994,
+          "map_wind_bias_kt": -4.34223756782484,
+          "map_wind_skill_vs_persistence_pct": 25.631891516826755,
+          "cqr80_coverage_disp_north_pct": 80.33015328545396,
+          "cqr80_coverage_disp_east_pct": 78.80801800836103,
+          "cqr80_coverage_delta_wind_pct": 79.24750777146532,
+          "map_circle_hit_pct": 57.36949297888305
+        }
+      },
+      "ri_alerts": {
+        "n": 9329,
+        "events": 569,
+        "roc_auc": 0.8259497556395503,
+        "pr_auc": 0.23889866124740022,
+        "base_rate": 0.06099260370886483,
+        "brier_skill": 0.09877031919441581,
+        "L1_on_RI": {
+          "events": 569,
+          "alerts": 1172,
+          "pod": 0.47627416520210897,
+          "far": 0.7687713310580204,
+          "pss": 0.3734202839235702
+        },
+        "B2_on_RI": {
+          "events": 569,
+          "alerts": 1961,
+          "pod": 0.6133567662565905,
+          "far": 0.8220295767465579,
+          "pss": 0.42933850141640784
+        },
+        "L2_on_hurricane_onset": {
+          "events": 751,
+          "alerts": 1324,
+          "pod": 0.7989347536617842,
+          "far": 0.5468277945619335,
+          "pss": 0.6847931802737974
+        },
+        "B1_on_hurricane_onset": {
+          "events": 751,
+          "alerts": 1397,
+          "pod": 0.5898801597869507,
+          "far": 0.6828919112383679,
+          "pss": 0.43947814181438255
+        }
+      },
+      "phase": {
+        "n": 13104,
+        "phase_m2_accuracy_pct": 79.18192918192918,
+        "phase_m2_macro_f1": 0.769843713974063,
+        "phase_m4_accuracy_pct": 82.11233211233211,
+        "phase_m4_macro_f1": 0.799353013538672
+      },
+      "intensity": {
+        "n": 10590,
+        "storms": 385,
+        "fusion_mae_kt": 9.26605049309807,
+        "fusion_bias_kt": -1.8878978615779716,
+        "fusion_stage_acc_pct": 69.42398489140699,
+        "cnn_mae_kt": 10.723798648448797,
+        "cnn_bias_kt": -2.685529742722696,
+        "cnn_stage_acc_pct": 64.93862134088762,
+        "era5_only_mae_kt": 12.378628485072504,
+        "era5_only_bias_kt": -1.9258041529843186,
+        "era5_only_stage_acc_pct": 60.273843248347504
+      },
+      "status": "tested_weaker",
+      "summary": "Tested; skill is clearly lower than in the Indian Ocean for track."
+    },
+    "SA": {
+      "storms": 2,
+      "rows": 41,
+      "forecast": {
+        "+6h": {
+          "n": 39,
+          "storms": 2,
+          "persistence_track_km": 71.67721171337385,
+          "const_velocity_track_km": 42.24143885820371,
+          "m3_track_km": 42.761986013900255,
+          "m4_track_km": 38.33205408822471,
+          "m4_track_median_km": 36.69224744825101,
+          "m4_track_skill_vs_cv_pct": 9.254857021092588,
+          "persistence_wind_mae_kt": 2.051282051282051,
+          "m4_wind_mae_kt": 2.6049890487161114,
+          "map_wind_mae_kt": 2.052074229483778,
+          "map_wind_bias_kt": -0.25481592482585,
+          "map_wind_skill_vs_persistence_pct": -0.03861868733419094,
+          "cqr80_coverage_disp_north_pct": 69.23076923076923,
+          "cqr80_coverage_disp_east_pct": 76.92307692307693,
+          "cqr80_coverage_delta_wind_pct": 92.3076923076923,
+          "map_circle_hit_pct": 48.717948717948715
+        },
+        "+12h": {
+          "n": 37,
+          "storms": 2,
+          "persistence_track_km": 134.80579137560738,
+          "const_velocity_track_km": 89.55302698503297,
+          "m3_track_km": 93.7109137094563,
+          "m4_track_km": 82.9583310302546,
+          "m4_track_median_km": 71.7660043427087,
+          "m4_track_skill_vs_cv_pct": 7.3640123363787,
+          "persistence_wind_mae_kt": 3.6486486486486487,
+          "m4_wind_mae_kt": 4.659665697404421,
+          "map_wind_mae_kt": 3.941766789494425,
+          "map_wind_bias_kt": -2.078933068206132,
+          "map_wind_skill_vs_persistence_pct": -8.033608304662021,
+          "cqr80_coverage_disp_north_pct": 72.97297297297297,
+          "cqr80_coverage_disp_east_pct": 83.78378378378379,
+          "cqr80_coverage_delta_wind_pct": 78.37837837837837,
+          "map_circle_hit_pct": 56.75675675675676
+        },
+        "+24h": {
+          "n": 33,
+          "storms": 2,
+          "persistence_track_km": 245.94061885609062,
+          "const_velocity_track_km": 181.034484344082,
+          "m3_track_km": 198.0152638830296,
+          "m4_track_km": 178.73431910050462,
+          "m4_track_median_km": 182.29778015855044,
+          "m4_track_skill_vs_cv_pct": 1.2705674567534686,
+          "persistence_wind_mae_kt": 5.757575757575758,
+          "m4_wind_mae_kt": 5.8814256697505725,
+          "map_wind_mae_kt": 5.450550743290489,
+          "map_wind_bias_kt": -3.037387058515864,
+          "map_wind_skill_vs_persistence_pct": 5.33253972179677,
+          "cqr80_coverage_disp_north_pct": 81.81818181818183,
+          "cqr80_coverage_disp_east_pct": 69.6969696969697,
+          "cqr80_coverage_delta_wind_pct": 78.78787878787878,
+          "map_circle_hit_pct": 45.45454545454545
+        }
+      },
+      "ri_alerts": {
+        "n": 33,
+        "events": 0,
+        "L1_on_RI": {
+          "events": 0,
+          "alerts": 3,
+          "pod": null,
+          "far": 1.0,
+          "pss": null
+        },
+        "B2_on_RI": {
+          "events": 0,
+          "alerts": 3,
+          "pod": null,
+          "far": 1.0,
+          "pss": null
+        },
+        "L2_on_hurricane_onset": {
+          "events": 3,
+          "alerts": 1,
+          "pod": 0.3333333333333333,
+          "far": 0.0,
+          "pss": 0.3333333333333333
+        },
+        "B1_on_hurricane_onset": {
+          "events": 3,
+          "alerts": 1,
+          "pod": 0.3333333333333333,
+          "far": 0.0,
+          "pss": 0.3333333333333333
+        }
+      },
+      "phase": {
+        "n": 41,
+        "phase_m2_accuracy_pct": 78.04878048780488,
+        "phase_m2_macro_f1": 0.5700757575757576,
+        "phase_m4_accuracy_pct": 75.60975609756098,
+        "phase_m4_macro_f1": 0.4876274487341047
+      },
+      "intensity": {
+        "n": 41,
+        "storms": 2,
+        "fusion_mae_kt": 6.19803921769305,
+        "fusion_bias_kt": -4.079161062473204,
+        "fusion_stage_acc_pct": 82.92682926829268,
+        "cnn_mae_kt": 5.7700079010754095,
+        "cnn_bias_kt": -1.5628570928806211,
+        "cnn_stage_acc_pct": 82.92682926829268,
+        "era5_only_mae_kt": 12.925105991721924,
+        "era5_only_bias_kt": -7.505012797003464,
+        "era5_only_stage_acc_pct": 58.536585365853654
+      },
+      "status": "limited",
+      "summary": "Only 2 past storms available, too few for a reliable test."
+    },
+    "ALL_OTHER_BASINS": {
+      "storms": 3014,
+      "rows": 94587,
+      "forecast": {
+        "+6h": {
+          "n": 79292,
+          "storms": 2869,
+          "persistence_track_km": 112.8887133839071,
+          "const_velocity_track_km": 32.5229177983045,
+          "m3_track_km": 38.162281528058045,
+          "m4_track_km": 34.28625167321834,
+          "m4_track_median_km": 26.48107666681594,
+          "m4_track_skill_vs_cv_pct": -5.421819425456853,
+          "persistence_wind_mae_kt": 3.643999394642587,
+          "m4_wind_mae_kt": 4.11298801491487,
+          "map_wind_mae_kt": 3.0845151675852045,
+          "map_wind_bias_kt": -0.8673048997392797,
+          "map_wind_skill_vs_persistence_pct": 15.353576289829718,
+          "cqr80_coverage_disp_north_pct": 81.90233567068557,
+          "cqr80_coverage_disp_east_pct": 83.56454623417243,
+          "cqr80_coverage_delta_wind_pct": 85.69464763153913,
+          "map_circle_hit_pct": 64.3116581748474
+        },
+        "+12h": {
+          "n": 76417,
+          "storms": 2867,
+          "persistence_track_km": 222.32666111839205,
+          "const_velocity_track_km": 74.89447110402507,
+          "m3_track_km": 91.36855263948596,
+          "m4_track_km": 78.44732039598175,
+          "m4_track_median_km": 62.36677435047789,
+          "m4_track_skill_vs_cv_pct": -4.743807172390513,
+          "persistence_wind_mae_kt": 7.033055471949959,
+          "m4_wind_mae_kt": 8.389997593725756,
+          "map_wind_mae_kt": 6.470146444053442,
+          "map_wind_bias_kt": -3.4640154602120323,
+          "map_wind_skill_vs_persistence_pct": 8.00376209375251,
+          "cqr80_coverage_disp_north_pct": 78.083410759386,
+          "cqr80_coverage_disp_east_pct": 79.15123598152243,
+          "cqr80_coverage_delta_wind_pct": 78.6657419160658,
+          "map_circle_hit_pct": 56.588193726526825
+        },
+        "+24h": {
+          "n": 70689,
+          "storms": 2844,
+          "persistence_track_km": 432.2468059566667,
+          "const_velocity_track_km": 184.13198067181867,
+          "m3_track_km": 209.01619584087683,
+          "m4_track_km": 187.54030318303734,
+          "m4_track_median_km": 152.16395521917593,
+          "m4_track_skill_vs_cv_pct": -1.8510214786063628,
+          "persistence_wind_mae_kt": 12.998783403358372,
+          "m4_wind_mae_kt": 13.861969394042472,
+          "map_wind_mae_kt": 11.788774880884867,
+          "map_wind_bias_kt": -7.274031816249527,
+          "map_wind_skill_vs_persistence_pct": 9.308629007241453,
+          "cqr80_coverage_disp_north_pct": 73.43858308930669,
+          "cqr80_coverage_disp_east_pct": 65.49675338454357,
+          "cqr80_coverage_delta_wind_pct": 73.89692880080352,
+          "map_circle_hit_pct": 48.16166588861068
+        }
+      },
+      "ri_alerts": {
+        "n": 70689,
+        "events": 4134,
+        "roc_auc": 0.8360491868146199,
+        "pr_auc": 0.24436085987617645,
+        "base_rate": 0.05848151763357807,
+        "brier_skill": 0.1133175973799121,
+        "L1_on_RI": {
+          "events": 4134,
+          "alerts": 9350,
+          "pod": 0.5435413642960812,
+          "far": 0.7596791443850267,
+          "pss": 0.43681760199422565
+        },
+        "B2_on_RI": {
+          "events": 4134,
+          "alerts": 14371,
+          "pod": 0.6306240928882438,
+          "far": 0.8185929997912462,
+          "pss": 0.45386802647700497
+        },
+        "L2_on_hurricane_onset": {
+          "events": 5609,
+          "alerts": 8197,
+          "pod": 0.7336423604920663,
+          "far": 0.49798706843967305,
+          "pss": 0.6436948041922117
+        },
+        "B1_on_hurricane_onset": {
+          "events": 5609,
+          "alerts": 9950,
+          "pod": 0.6289891246211445,
+          "far": 0.6454271356783919,
+          "pss": 0.4874792749009912
+        }
+      },
+      "phase": {
+        "n": 86720,
+        "phase_m2_accuracy_pct": 74.86738929889299,
+        "phase_m2_macro_f1": 0.7120432651119143,
+        "phase_m4_accuracy_pct": 76.78736162361623,
+        "phase_m4_macro_f1": 0.7312685062441169
+      },
+      "intensity": {
+        "n": 80078,
+        "storms": 2841,
+        "fusion_mae_kt": 9.811304905623054,
+        "fusion_bias_kt": -4.758534607739235,
+        "fusion_stage_acc_pct": 67.04088513699143,
+        "cnn_mae_kt": 11.324616071361444,
+        "cnn_bias_kt": -6.244807560587564,
+        "cnn_stage_acc_pct": 62.77754189665077,
+        "era5_only_mae_kt": 13.111743646966044,
+        "era5_only_bias_kt": -1.905294541965292,
+        "era5_only_stage_acc_pct": 60.26873798046905
+      }
+    }
+  },
+  "indian_ocean_reference": {
+    "ALL_IO_VAL": {
+      "storms": 145,
+      "rows": 4331,
+      "forecast": {
+        "+6h": {
+          "n": 3255,
+          "storms": 119,
+          "persistence_track_km": 84.91918060520526,
+          "const_velocity_track_km": 29.342079676790586,
+          "m3_track_km": 28.877024274741366,
+          "m4_track_km": 27.413553903620105,
+          "m4_track_median_km": 22.288725244807555,
+          "m4_track_skill_vs_cv_pct": 6.5725599358110065,
+          "persistence_wind_mae_kt": 3.4623655913978495,
+          "m4_wind_mae_kt": 2.9630117261885562,
+          "map_wind_mae_kt": 2.837552769694376,
+          "map_wind_bias_kt": -0.4320803388856164,
+          "map_wind_skill_vs_persistence_pct": 18.04583615478976,
+          "cqr80_coverage_disp_north_pct": 82.91858678955452,
+          "cqr80_coverage_disp_east_pct": 81.65898617511522,
+          "cqr80_coverage_delta_wind_pct": 82.36559139784946,
+          "map_circle_hit_pct": 64.97695852534562
+        },
+        "+12h": {
+          "n": 3136,
+          "storms": 119,
+          "persistence_track_km": 166.1527425335091,
+          "const_velocity_track_km": 66.20337288073134,
+          "m3_track_km": 63.13968226496238,
+          "m4_track_km": 57.62786703199417,
+          "m4_track_median_km": 47.43351585069661,
+          "m4_track_skill_vs_cv_pct": 12.953276359780585,
+          "persistence_wind_mae_kt": 6.610331632653061,
+          "m4_wind_mae_kt": 4.8222369138078145,
+          "map_wind_mae_kt": 4.803659423387179,
+          "map_wind_bias_kt": -0.10609768106107273,
+          "map_wind_skill_vs_persistence_pct": 27.331037377027524,
+          "cqr80_coverage_disp_north_pct": 82.71683673469387,
+          "cqr80_coverage_disp_east_pct": 82.46173469387756,
+          "cqr80_coverage_delta_wind_pct": 80.86734693877551,
+          "map_circle_hit_pct": 65.27423469387756
+        },
+        "+24h": {
+          "n": 2898,
+          "storms": 119,
+          "persistence_track_km": 321.1108398435743,
+          "const_velocity_track_km": 158.81965512522822,
+          "m3_track_km": 145.47352184807139,
+          "m4_track_km": 130.2473295475241,
+          "m4_track_median_km": 113.52429831469945,
+          "m4_track_skill_vs_cv_pct": 17.990421623302886,
+          "persistence_wind_mae_kt": 12.173913043478262,
+          "m4_wind_mae_kt": 8.157424623129565,
+          "map_wind_mae_kt": 8.196921090459401,
+          "map_wind_bias_kt": -0.44403438213962726,
+          "map_wind_skill_vs_persistence_pct": 32.66814818551207,
+          "cqr80_coverage_disp_north_pct": 81.46997929606626,
+          "cqr80_coverage_disp_east_pct": 84.19599723947549,
+          "cqr80_coverage_delta_wind_pct": 81.53899240855763,
+          "map_circle_hit_pct": 65.21739130434783
+        }
+      },
+      "ri_alerts": {
+        "n": 2898,
+        "events": 160,
+        "roc_auc": 0.8647712746530314,
+        "pr_auc": 0.2746076351994017,
+        "base_rate": 0.05521048999309869,
+        "brier_skill": 0.15423409763484897,
+        "L1_on_RI": {
+          "events": 160,
+          "alerts": 498,
+          "pod": 0.65,
+          "far": 0.7911646586345381,
+          "pss": 0.5060993425858291
+        },
+        "B2_on_RI": {
+          "events": 160,
+          "alerts": 546,
+          "pod": 0.60625,
+          "far": 0.8223443223443223,
+          "pss": 0.44226168736303867
+        },
+        "L2_on_hurricane_onset": {
+          "events": 201,
+          "alerts": 445,
+          "pod": 0.8557213930348259,
+          "far": 0.6134831460674157,
+          "pss": 0.7246604232796651
+        },
+        "B1_on_hurricane_onset": {
+          "events": 201,
+          "alerts": 377,
+          "pod": 0.582089552238806,
+          "far": 0.6896551724137931,
+          "pss": 0.45726958104341475
+        }
+      },
+      "phase": {
+        "n": 3935,
+        "phase_m2_accuracy_pct": 82.7700127064803,
+        "phase_m2_macro_f1": 0.8047348492996902,
+        "phase_m4_accuracy_pct": 83.4561626429479,
+        "phase_m4_macro_f1": 0.8134951809380127
+      },
+      "intensity": {
+        "n": 3204,
+        "storms": 117,
+        "fusion_mae_kt": 8.594203788242982,
+        "fusion_bias_kt": -1.4050349951088057,
+        "fusion_stage_acc_pct": 70.94257178526841,
+        "cnn_mae_kt": 9.94254650277889,
+        "cnn_bias_kt": -1.644719987028696,
+        "cnn_stage_acc_pct": 67.29088639200998,
+        "era5_only_mae_kt": 11.680807624503865,
+        "era5_only_bias_kt": -0.654176246954518,
+        "era5_only_stage_acc_pct": 62.14107365792759
+      }
+    },
+    "NI_VAL": {
+      "storms": 42,
+      "rows": 783,
+      "forecast": {
+        "+6h": {
+          "n": 561,
+          "storms": 27,
+          "persistence_track_km": 84.44553954172751,
+          "const_velocity_track_km": 33.49442173426435,
+          "m3_track_km": 32.290064136378874,
+          "m4_track_km": 30.64916605898029,
+          "m4_track_median_km": 25.54331439410917,
+          "m4_track_skill_vs_cv_pct": 8.494715024064448,
+          "persistence_wind_mae_kt": 3.6363636363636362,
+          "m4_wind_mae_kt": 2.982343509262357,
+          "map_wind_mae_kt": 2.9285413334511756,
+          "map_wind_bias_kt": -0.3967410651875439,
+          "map_wind_skill_vs_persistence_pct": 19.465113330092663,
+          "cqr80_coverage_disp_north_pct": 83.42245989304813,
+          "cqr80_coverage_disp_east_pct": 80.74866310160428,
+          "cqr80_coverage_delta_wind_pct": 85.02673796791443,
+          "map_circle_hit_pct": 62.92335115864528
+        },
+        "+12h": {
+          "n": 534,
+          "storms": 27,
+          "persistence_track_km": 164.9804088452556,
+          "const_velocity_track_km": 70.52128931497445,
+          "m3_track_km": 64.03757756722275,
+          "m4_track_km": 57.59252748632266,
+          "m4_track_median_km": 47.42735862087857,
+          "m4_track_skill_vs_cv_pct": 18.333133092486598,
+          "persistence_wind_mae_kt": 6.722846441947565,
+          "m4_wind_mae_kt": 4.723834464034108,
+          "map_wind_mae_kt": 4.840208441689378,
+          "map_wind_bias_kt": -0.08409087604408515,
+          "map_wind_skill_vs_persistence_pct": 28.003584739216492,
+          "cqr80_coverage_disp_north_pct": 81.08614232209737,
+          "cqr80_coverage_disp_east_pct": 81.27340823970037,
+          "cqr80_coverage_delta_wind_pct": 82.95880149812734,
+          "map_circle_hit_pct": 63.670411985018724
+        },
+        "+24h": {
+          "n": 480,
+          "storms": 27,
+          "persistence_track_km": 318.68099333656085,
+          "const_velocity_track_km": 158.74601253054524,
+          "m3_track_km": 136.95084969070265,
+          "m4_track_km": 120.48333323494487,
+          "m4_track_median_km": 104.97559198752562,
+          "m4_track_skill_vs_cv_pct": 24.103080566031878,
+          "persistence_wind_mae_kt": 12.041666666666666,
+          "m4_wind_mae_kt": 7.779354741117785,
+          "map_wind_mae_kt": 8.160736950277027,
+          "map_wind_bias_kt": 0.18413444011835706,
+          "map_wind_skill_vs_persistence_pct": 32.22917411534648,
+          "cqr80_coverage_disp_north_pct": 79.79166666666667,
+          "cqr80_coverage_disp_east_pct": 82.5,
+          "cqr80_coverage_delta_wind_pct": 82.91666666666667,
+          "map_circle_hit_pct": 63.74999999999999
+        }
+      },
+      "ri_alerts": {
+        "n": 480,
+        "events": 27,
+        "roc_auc": 0.8334968522606492,
+        "pr_auc": 0.24441801406956423,
+        "base_rate": 0.05625,
+        "brier_skill": 0.0701896348123573,
+        "L1_on_RI": {
+          "events": 27,
+          "alerts": 57,
+          "pod": 0.4074074074074074,
+          "far": 0.8070175438596491,
+          "pss": 0.3058621535442727
+        },
+        "B2_on_RI": {
+          "events": 27,
+          "alerts": 94,
+          "pod": 0.6666666666666666,
+          "far": 0.8085106382978723,
+          "pss": 0.4988962472406181
+        },
+        "L2_on_hurricane_onset": {
+          "events": 32,
+          "alerts": 73,
+          "pod": 0.75,
+          "far": 0.6712328767123288,
+          "pss": 0.6227272727272728
+        },
+        "B1_on_hurricane_onset": {
+          "events": 32,
+          "alerts": 50,
+          "pod": 0.625,
+          "far": 0.6,
+          "pss": 0.547077922077922
+        }
+      },
+      "phase": {
+        "n": 593,
+        "phase_m2_accuracy_pct": 85.66610455311972,
+        "phase_m2_macro_f1": 0.8379080060584279,
+        "phase_m4_accuracy_pct": 85.83473861720068,
+        "phase_m4_macro_f1": 0.8345918541641221
+      },
+      "intensity": {
+        "n": 586,
+        "storms": 27,
+        "fusion_mae_kt": 8.214211714552532,
+        "fusion_bias_kt": -1.1688378304751659,
+        "fusion_stage_acc_pct": 75.59726962457339,
+        "cnn_mae_kt": 9.834874891990689,
+        "cnn_bias_kt": -1.2474617746502874,
+        "cnn_stage_acc_pct": 69.45392491467577,
+        "era5_only_mae_kt": 9.267742517320244,
+        "era5_only_bias_kt": -1.4783999001955306,
+        "era5_only_stage_acc_pct": 70.30716723549489
+      }
+    },
+    "SI_VAL": {
+      "storms": 103,
+      "rows": 3548,
+      "forecast": {
+        "+6h": {
+          "n": 2694,
+          "storms": 92,
+          "persistence_track_km": 85.017811873435,
+          "const_velocity_track_km": 28.477393747227556,
+          "m3_track_km": 28.16629102961195,
+          "m4_track_km": 26.739768298884744,
+          "m4_track_median_km": 21.632567994526845,
+          "m4_track_skill_vs_cv_pct": 6.10177133401465,
+          "persistence_wind_mae_kt": 3.4261321455085376,
+          "m4_wind_mae_kt": 2.9589860653480202,
+          "map_wind_mae_kt": 2.8186052625423477,
+          "map_wind_bias_kt": -0.4394394081300924,
+          "map_wind_skill_vs_persistence_pct": 17.732149758514794,
+          "cqr80_coverage_disp_north_pct": 82.81365998515219,
+          "cqr80_coverage_disp_east_pct": 81.84855233853007,
+          "cqr80_coverage_delta_wind_pct": 81.81143281365999,
+          "map_circle_hit_pct": 65.40460282108388
+        },
+        "+12h": {
+          "n": 2602,
+          "storms": 92,
+          "persistence_track_km": 166.3933367646879,
+          "const_velocity_track_km": 65.31722092996813,
+          "m3_track_km": 62.95541013144698,
+          "m4_track_km": 57.63511965205127,
+          "m4_track_median_km": 47.436130350979795,
+          "m4_track_skill_vs_cv_pct": 11.761218815713947,
+          "persistence_wind_mae_kt": 6.587240584166026,
+          "m4_wind_mae_kt": 4.842431728634548,
+          "map_wind_mae_kt": 4.796158587194491,
+          "map_wind_bias_kt": -0.11061406610299102,
+          "map_wind_skill_vs_persistence_pct": 27.19017127257838,
+          "cqr80_coverage_disp_north_pct": 83.05149884704073,
+          "cqr80_coverage_disp_east_pct": 82.70561106840891,
+          "cqr80_coverage_delta_wind_pct": 80.43812451960031,
+          "map_circle_hit_pct": 65.60338201383551
+        },
+        "+24h": {
+          "n": 2418,
+          "storms": 92,
+          "persistence_track_km": 321.5931915074976,
+          "const_velocity_track_km": 158.83427400258466,
+          "m3_track_km": 147.1653674376235,
+          "m4_track_km": 132.18559184282518,
+          "m4_track_median_km": 115.35571134449032,
+          "m4_track_skill_vs_cv_pct": 16.77766485042507,
+          "persistence_wind_mae_kt": 12.200165425971878,
+          "m4_wind_mae_kt": 8.232475716332894,
+          "map_wind_mae_kt": 8.20410404632687,
+          "map_wind_bias_kt": -0.5687329076498969,
+          "map_wind_skill_vs_persistence_pct": 32.754157342310606,
+          "cqr80_coverage_disp_north_pct": 81.80314309346566,
+          "cqr80_coverage_disp_east_pct": 84.53267162944582,
+          "cqr80_coverage_delta_wind_pct": 81.26550868486352,
+          "map_circle_hit_pct": 65.50868486352357
+        }
+      },
+      "ri_alerts": {
+        "n": 2418,
+        "events": 133,
+        "roc_auc": 0.8767377963508333,
+        "pr_auc": 0.2866712301496127,
+        "base_rate": 0.05500413564929694,
+        "brier_skill": 0.17126907853346773,
+        "L1_on_RI": {
+          "events": 133,
+          "alerts": 441,
+          "pod": 0.6992481203007519,
+          "far": 0.7891156462585034,
+          "pss": 0.54695052730294
+        },
+        "B2_on_RI": {
+          "events": 133,
+          "alerts": 452,
+          "pod": 0.5939849624060151,
+          "far": 0.8252212389380531,
+          "pss": 0.4307464503710041
+        },
+        "L2_on_hurricane_onset": {
+          "events": 169,
+          "alerts": 372,
+          "pod": 0.8757396449704142,
+          "far": 0.6021505376344086,
+          "pss": 0.7438197391989183
+        },
+        "B1_on_hurricane_onset": {
+          "events": 169,
+          "alerts": 327,
+          "pod": 0.5739644970414202,
+          "far": 0.7033639143730887,
+          "pss": 0.4385110223653307
+        }
+      },
+      "phase": {
+        "n": 3342,
+        "phase_m2_accuracy_pct": 82.25613405146619,
+        "phase_m2_macro_f1": 0.7978660446268471,
+        "phase_m4_accuracy_pct": 83.03411131059246,
+        "phase_m4_macro_f1": 0.8089696622999774
+      },
+      "intensity": {
+        "n": 2618,
+        "storms": 90,
+        "fusion_mae_kt": 8.679259309703108,
+        "fusion_bias_kt": -1.4579041847479626,
+        "fusion_stage_acc_pct": 69.90068754774637,
+        "cnn_mae_kt": 9.966647176545845,
+        "cnn_bias_kt": -1.7336402744441837,
+        "cnn_stage_acc_pct": 66.80672268907563,
+        "era5_only_mae_kt": 12.220936025118688,
+        "era5_only_bias_kt": -0.4696861549762012,
+        "era5_only_stage_acc_pct": 60.31321619556914
+      }
+    }
+  },
+  "reference_note": "Indian Ocean reference is the validation split (the test split stays locked); val was used for some model choices, so it is mildly optimistic."
+}

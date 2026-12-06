@@ -1,0 +1,235 @@
+{
+  "storm": {
+    "sid": "2026321N11087",
+    "name": "AKVAN",
+    "basin": "NI",
+    "basin_name": "North Indian Ocean",
+    "time_utc": "2026-11-19 12:00",
+    "lat": 16.0,
+    "lon": 85.30000000000001,
+    "wind_kt": 35.0,
+    "n_fixes": 23
+  },
+  "sources": {
+    "track": "IBTrACS ACTIVE",
+    "weather": "GFS 0.25 2026-11-19 12Z+000h",
+    "ir": "GMGSI_LW/2026/11/19/12/GLOBCOMPLIR_v3r0_blend_s202611191200000_e202611191209599_c202611191233416.nc",
+    "ir_missing_frac": 0.0
+  },
+  "track": [
+    {
+      "time_utc": "2026-11-16 18:00",
+      "lat": 11.3,
+      "lon": 86.69999999999999,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-16 21:00",
+      "lat": 11.4,
+      "lon": 87.0,
+      "wind_kt": 37.0
+    },
+    {
+      "time_utc": "2026-11-17 00:00",
+      "lat": 11.6,
+      "lon": 87.19999999999999,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-17 03:00",
+      "lat": 11.8,
+      "lon": 87.30000000000001,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-17 06:00",
+      "lat": 12.0,
+      "lon": 87.30000000000001,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-17 09:00",
+      "lat": 12.1,
+      "lon": 87.30000000000001,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-17 12:00",
+      "lat": 12.2,
+      "lon": 87.30000000000001,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-17 15:00",
+      "lat": 12.7,
+      "lon": 87.30000000000001,
+      "wind_kt": 42.0
+    },
+    {
+      "time_utc": "2026-11-17 18:00",
+      "lat": 13.1,
+      "lon": 87.30000000000001,
+      "wind_kt": 45.0
+    },
+    {
+      "time_utc": "2026-11-17 21:00",
+      "lat": 13.1,
+      "lon": 87.10000000000002,
+      "wind_kt": 45.0
+    },
+    {
+      "time_utc": "2026-11-18 00:00",
+      "lat": 13.0,
+      "lon": 86.89999999999998,
+      "wind_kt": 45.0
+    },
+    {
+      "time_utc": "2026-11-18 03:00",
+      "lat": 13.0,
+      "lon": 86.89999999999998,
+      "wind_kt": 42.0
+    },
+    {
+      "time_utc": "2026-11-18 06:00",
+      "lat": 13.1,
+      "lon": 86.89999999999998,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-18 09:00",
+      "lat": 13.3,
+      "lon": 86.69999999999999,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-18 12:00",
+      "lat": 13.6,
+      "lon": 86.5,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-18 15:00",
+      "lat": 13.7,
+      "lon": 86.39999999999998,
+      "wind_kt": 37.0
+    },
+    {
+      "time_utc": "2026-11-18 18:00",
+      "lat": 13.8,
+      "lon": 86.39999999999998,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-18 21:00",
+      "lat": 14.2,
+      "lon": 86.39999999999998,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-19 00:00",
+      "lat": 14.6,
+      "lon": 86.19999999999999,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-19 03:00",
+      "lat": 14.8,
+      "lon": 85.80000000000001,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-19 06:00",
+      "lat": 15.1,
+      "lon": 85.39999999999998,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-19 09:00",
+      "lat": 15.5,
+      "lon": 85.30000000000001,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-19 12:00",
+      "lat": 16.0,
+      "lon": 85.30000000000001,
+      "wind_kt": 35.0
+    }
+  ],
+  "ir_crop_file": "2026321N11087_202611191200_ir.npy",
+  "features": {
+    "LAT": 16.0,
+    "LON": 85.3,
+    "hour_sin": 0.0,
+    "hour_cos": -1.0,
+    "doy_sin": -0.6645,
+    "doy_cos": 0.7473,
+    "is_si": 0.0,
+    "current_usa_wind": 35.0,
+    "storm_age_hours": 66.0,
+    "disp_north_prev6h": 100.0251,
+    "disp_east_prev6h": -10.7302,
+    "delta_wind_prev6h": 0.0,
+    "disp_north_prev12h": 155.5946,
+    "disp_east_prev12h": -96.7952,
+    "delta_wind_prev12h": 0.0,
+    "disp_north_prev24h": 266.7336,
+    "disp_east_prev24h": -129.6273,
+    "delta_wind_prev24h": -4.0,
+    "shear_mag_kt": 11.49,
+    "shear_u_ms": 2.36,
+    "shear_v_ms": 5.42,
+    "steer_u_ms": 0.92,
+    "steer_v_ms": 5.2,
+    "steer_spd_kt": 10.27,
+    "q700_ring_gkg": 6.92,
+    "min_msl_hpa": 1001.1,
+    "max_wind10_kt": 34.2,
+    "mean_wind10_kt": 8.29,
+    "mean_t2m_c": 25.21,
+    "t300_center_c": -27.83,
+    "t300_ring_c": -28.75,
+    "warm_core_k": 0.92,
+    "vort850_1e5s": 8.26,
+    "vort850_peak_1e5s": 95.52
+  },
+  "forecast": {
+    "+6h": {
+      "lat": 16.868,
+      "lon": 85.308,
+      "approx_radius_km": 27.1,
+      "wind_q10_kt": 28.5,
+      "wind_q50_kt": 35.0,
+      "wind_q90_kt": 40.0
+    },
+    "+12h": {
+      "lat": 17.554,
+      "lon": 85.483,
+      "approx_radius_km": 58.8,
+      "wind_q10_kt": 26.0,
+      "wind_q50_kt": 35.2,
+      "wind_q90_kt": 43.1
+    },
+    "+24h": {
+      "lat": 19.418,
+      "lon": 85.634,
+      "approx_radius_km": 145.0,
+      "wind_q10_kt": 18.6,
+      "wind_q50_kt": 34.7,
+      "wind_q90_kt": 49.7
+    }
+  },
+  "ri_probability": 0.0155,
+  "alert_level": "None",
+  "phase": "mature",
+  "phase_model": "outputs/frozen_v2/phase_classifier_m4_full.joblib",
+  "satellite_intensity": {
+    "fusion_intensity_kt": 56.5,
+    "cnn_intensity_kt": 52.0
+  },
+  "model_coverage": {
+    "status": "trained",
+    "note": "Region the models were trained on (Indian Ocean)."
+  },
+  "caveat": "Proof of concept: models were trained on ERA5 + GridSat, not GFS + GMGSI. Not for operational use."
+}

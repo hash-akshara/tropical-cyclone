@@ -1,0 +1,1067 @@
+{
+  "generated_at": "2026-10-16T11:09:01.315121",
+  "part_a_tabular": {
+    "basin_storm_summary": {
+      "NI": {
+        "unrated_storms": 98,
+        "unrated_rows": 1004,
+        "weak_storms": 7,
+        "weak_rows": 124
+      },
+      "SI": {
+        "unrated_storms": 91,
+        "unrated_rows": 1820,
+        "weak_storms": 19,
+        "weak_rows": 332
+      }
+    },
+    "diagnostic_summary": {
+      "NI": {
+        "total_unrated_storms": 98,
+        "storms_with_other_agency_data": 95,
+        "storms_with_no_agency_data": 3,
+        "mean_peak_wind_kt": 27.0,
+        "median_peak_wind_kt": 25.0,
+        "min_peak_wind_kt": 4.0,
+        "max_peak_wind_kt": 45.0,
+        "below_34kt_depressions": 91,
+        "gale_34_to_63kt": 4,
+        "hurricane_64kt_plus": 0
+      },
+      "SI": {
+        "total_unrated_storms": 91,
+        "storms_with_other_agency_data": 77,
+        "storms_with_no_agency_data": 14,
+        "mean_peak_wind_kt": 40.4,
+        "median_peak_wind_kt": 36.0,
+        "min_peak_wind_kt": 20.0,
+        "max_peak_wind_kt": 110.0,
+        "below_34kt_depressions": 26,
+        "gale_34_to_63kt": 46,
+        "hurricane_64kt_plus": 5
+      }
+    },
+    "phase_v2_counts": {
+      "train": {
+        "NI": {
+          "formation": 1007,
+          "developing": 443,
+          "mature": 921,
+          "decaying": 671,
+          "weak": 89,
+          "unrated": 695,
+          "total": 3826
+        },
+        "SI": {
+          "formation": 4089,
+          "developing": 2595,
+          "mature": 3900,
+          "decaying": 5278,
+          "weak": 279,
+          "unrated": 1421,
+          "total": 17562
+        }
+      },
+      "val": {
+        "NI": {
+          "formation": 219,
+          "developing": 85,
+          "mature": 177,
+          "decaying": 112,
+          "weak": 35,
+          "unrated": 155,
+          "total": 783
+        },
+        "SI": {
+          "formation": 903,
+          "developing": 527,
+          "mature": 810,
+          "decaying": 1104,
+          "weak": 21,
+          "unrated": 185,
+          "total": 3550
+        }
+      },
+      "test": {
+        "NI": {
+          "formation": 201,
+          "developing": 114,
+          "mature": 226,
+          "decaying": 168,
+          "weak": 0,
+          "unrated": 154,
+          "total": 863
+        },
+        "SI": {
+          "formation": 949,
+          "developing": 525,
+          "mature": 784,
+          "decaying": 1015,
+          "weak": 32,
+          "unrated": 214,
+          "total": 3519
+        }
+      }
+    }
+  },
+  "part_b_arrays": {
+    "sample_timestamps": [
+      {
+        "basin": "NI",
+        "sid": "1982120N11083",
+        "name": "UNNAMED",
+        "time": "1982-05-04 00:00:00",
+        "hour": 0,
+        "phase_v2": "mature",
+        "wind_kt": 115.0,
+        "peak_kt": 120.0
+      },
+      {
+        "basin": "NI",
+        "sid": "2001141N14068",
+        "name": "UNNAMED",
+        "time": "2001-05-27 00:00:00",
+        "hour": 0,
+        "phase_v2": "decaying",
+        "wind_kt": 50.0,
+        "peak_kt": 110.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1999031N08092",
+        "name": "UNNAMED",
+        "time": "1999-02-01 00:00:00",
+        "hour": 0,
+        "phase_v2": "formation",
+        "wind_kt": 25.0,
+        "peak_kt": 40.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1996332N09092",
+        "name": "UNNAMED",
+        "time": "1996-11-29 06:00:00",
+        "hour": 6,
+        "phase_v2": "developing",
+        "wind_kt": 45.0,
+        "peak_kt": 75.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1988327N06100",
+        "name": "UNNAMED",
+        "time": "1988-11-29 06:00:00",
+        "hour": 6,
+        "phase_v2": "mature",
+        "wind_kt": 105.0,
+        "peak_kt": 110.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1990320N15076",
+        "name": "UNNAMED",
+        "time": "1990-11-17 06:00:00",
+        "hour": 6,
+        "phase_v2": "unrated",
+        "wind_kt": null,
+        "peak_kt": null
+      },
+      {
+        "basin": "NI",
+        "sid": "1990124N09088",
+        "name": "UNNAMED",
+        "time": "1990-05-08 12:00:00",
+        "hour": 12,
+        "phase_v2": "mature",
+        "wind_kt": 125.0,
+        "peak_kt": 125.0
+      },
+      {
+        "basin": "NI",
+        "sid": "2004332N02072",
+        "name": "UNNAMED",
+        "time": "2004-12-02 12:00:00",
+        "hour": 12,
+        "phase_v2": "decaying",
+        "wind_kt": 40.0,
+        "peak_kt": 65.0
+      },
+      {
+        "basin": "NI",
+        "sid": "2005007N04085",
+        "name": "UNNAMED",
+        "time": "2005-01-08 12:00:00",
+        "hour": 12,
+        "phase_v2": "weak",
+        "wind_kt": 30.0,
+        "peak_kt": 30.0
+      },
+      {
+        "basin": "NI",
+        "sid": "2017147N14087",
+        "name": "MORA",
+        "time": "2017-05-28 18:00:00",
+        "hour": 18,
+        "phase_v2": "developing",
+        "wind_kt": 45.0,
+        "peak_kt": 80.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1987155N16061",
+        "name": "UNNAMED",
+        "time": "1987-06-04 18:00:00",
+        "hour": 18,
+        "phase_v2": "mature",
+        "wind_kt": 40.0,
+        "peak_kt": 50.0
+      },
+      {
+        "basin": "NI",
+        "sid": "1991113N10091",
+        "name": "UNNAMED",
+        "time": "1991-04-23 18:00:00",
+        "hour": 18,
+        "phase_v2": "formation",
+        "wind_kt": 25.0,
+        "peak_kt": 140.0
+      },
+      {
+        "basin": "SI",
+        "sid": "1984094S10080",
+        "name": "KAMISY",
+        "time": "1984-04-09 00:00:00",
+        "hour": 0,
+        "phase_v2": "mature",
+        "wind_kt": 100.0,
+        "peak_kt": 100.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2007315S05095",
+        "name": "ARIEL:LEE",
+        "time": "2007-11-24 00:00:00",
+        "hour": 0,
+        "phase_v2": "decaying",
+        "wind_kt": 20.0,
+        "peak_kt": 60.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2019067S11115",
+        "name": "SAVANNAH",
+        "time": "2019-03-09 00:00:00",
+        "hour": 0,
+        "phase_v2": "formation",
+        "wind_kt": null,
+        "peak_kt": 105.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2021042S23040",
+        "name": "GUAMBE",
+        "time": "2021-02-17 06:00:00",
+        "hour": 6,
+        "phase_v2": "developing",
+        "wind_kt": 35.0,
+        "peak_kt": 90.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2013350S08099",
+        "name": "BRUCE",
+        "time": "2013-12-22 06:00:00",
+        "hour": 6,
+        "phase_v2": "mature",
+        "wind_kt": 135.0,
+        "peak_kt": 140.0
+      },
+      {
+        "basin": "SI",
+        "sid": "1989010S15063",
+        "name": "DONA",
+        "time": "1989-01-15 06:00:00",
+        "hour": 6,
+        "phase_v2": "unrated",
+        "wind_kt": null,
+        "peak_kt": null
+      },
+      {
+        "basin": "SI",
+        "sid": "2013360S12124",
+        "name": "CHRISTINE",
+        "time": "2013-12-30 12:00:00",
+        "hour": 12,
+        "phase_v2": "mature",
+        "wind_kt": 100.0,
+        "peak_kt": 100.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2021053S13128",
+        "name": "MARIAN",
+        "time": "2021-03-03 12:00:00",
+        "hour": 12,
+        "phase_v2": "decaying",
+        "wind_kt": 50.0,
+        "peak_kt": 100.0
+      },
+      {
+        "basin": "SI",
+        "sid": "1989284S08080",
+        "name": "UNNAMED",
+        "time": "1989-10-15 12:00:00",
+        "hour": 12,
+        "phase_v2": "weak",
+        "wind_kt": 30.0,
+        "peak_kt": 30.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2012024S15116",
+        "name": "IGGY",
+        "time": "2012-01-28 18:00:00",
+        "hour": 18,
+        "phase_v2": "developing",
+        "wind_kt": 55.0,
+        "peak_kt": 70.0
+      },
+      {
+        "basin": "SI",
+        "sid": "2015013S18038",
+        "name": "CHEDZA",
+        "time": "2015-01-20 18:00:00",
+        "hour": 18,
+        "phase_v2": "mature",
+        "wind_kt": 40.0,
+        "peak_kt": 50.0
+      },
+      {
+        "basin": "SI",
+        "sid": "1988076S14056",
+        "name": "HELY",
+        "time": "1988-03-16 18:00:00",
+        "hour": 18,
+        "phase_v2": "formation",
+        "wind_kt": null,
+        "peak_kt": 45.0
+      }
+    ],
+    "era5_profiles": [
+      {
+        "channel": 0,
+        "min": -31.400848388671875,
+        "max": 27.262237548828125,
+        "mean": 0.3688530608390768,
+        "nan_count": 0,
+        "variable": "u10 (10m Zonal Wind, m/s)"
+      },
+      {
+        "channel": 1,
+        "min": -29.06376075744629,
+        "max": 30.032791137695312,
+        "mean": 0.7458230952421824,
+        "nan_count": 0,
+        "variable": "v10 (10m Meridional Wind, m/s)"
+      },
+      {
+        "channel": 2,
+        "min": 261.2908935546875,
+        "max": 317.30999755859375,
+        "mean": 299.2801907857259,
+        "nan_count": 0,
+        "variable": "t2m (2m Air Temperature, K)"
+      },
+      {
+        "channel": 3,
+        "min": 95989.75,
+        "max": 102966.1875,
+        "mean": 100819.87337239583,
+        "nan_count": 0,
+        "variable": "msl (Mean Sea Level Pressure, Pa)"
+      },
+      {
+        "channel": 4,
+        "min": 200353.125,
+        "max": 203786.4375,
+        "mean": 201960.16145833334,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 50 hPa"
+      },
+      {
+        "channel": 5,
+        "min": 159469.125,
+        "max": 164177.4375,
+        "mean": 162617.02799479166,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 100 hPa"
+      },
+      {
+        "channel": 6,
+        "min": 134198.9375,
+        "max": 140982.0,
+        "mean": 139475.33723958334,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 150 hPa"
+      },
+      {
+        "channel": 7,
+        "min": 115918.6875,
+        "max": 123135.75,
+        "mean": 121830.4267578125,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 200 hPa"
+      },
+      {
+        "channel": 8,
+        "min": 101507.5625,
+        "max": 108350.1875,
+        "mean": 107283.06022135417,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 250 hPa"
+      },
+      {
+        "channel": 9,
+        "min": 89584.8125,
+        "max": 95679.25,
+        "mean": 94819.92740885417,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 300 hPa"
+      },
+      {
+        "channel": 10,
+        "min": 70160.265625,
+        "max": 74973.1640625,
+        "mean": 74134.36946614583,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 400 hPa"
+      },
+      {
+        "channel": 11,
+        "min": 54251.3984375,
+        "max": 58127.58203125,
+        "mean": 57279.635579427086,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 500 hPa"
+      },
+      {
+        "channel": 12,
+        "min": 39677.50390625,
+        "max": 43934.51953125,
+        "mean": 43024.7626953125,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 600 hPa"
+      },
+      {
+        "channel": 13,
+        "min": 26899.765625,
+        "max": 31558.45703125,
+        "mean": 30627.963053385418,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 700 hPa"
+      },
+      {
+        "channel": 14,
+        "min": 10465.7265625,
+        "max": 15716.52734375,
+        "mean": 14543.249674479166,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 850 hPa"
+      },
+      {
+        "channel": 15,
+        "min": 3191.844970703125,
+        "max": 8846.1142578125,
+        "mean": 7383.229573567708,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 925 hPa"
+      },
+      {
+        "channel": 16,
+        "min": -3493.478759765625,
+        "max": 2421.356689453125,
+        "mean": 702.3839807510376,
+        "nan_count": 0,
+        "variable": "z (Geopotential, m^2/s^2) at 1000 hPa"
+      },
+      {
+        "channel": 17,
+        "min": 2.1761270545539446e-06,
+        "max": 3.2265425033983774e-06,
+        "mean": 2.659757304475837e-06,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 50 hPa"
+      },
+      {
+        "channel": 18,
+        "min": 3.781568125305057e-07,
+        "max": 4.757833266921807e-06,
+        "mean": 2.3227796740836006e-06,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 100 hPa"
+      },
+      {
+        "channel": 19,
+        "min": 4.5596908648803947e-07,
+        "max": 3.683692557387985e-05,
+        "mean": 1.1674823194122533e-05,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 150 hPa"
+      },
+      {
+        "channel": 20,
+        "min": -9.435643164579233e-07,
+        "max": 0.0002407614520052448,
+        "mean": 6.018442854838213e-05,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 200 hPa"
+      },
+      {
+        "channel": 21,
+        "min": -8.219993105740286e-06,
+        "max": 0.0007966282428242266,
+        "mean": 0.0001828682055323346,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 250 hPa"
+      },
+      {
+        "channel": 22,
+        "min": 1.0024248808804259e-07,
+        "max": 0.0017772604478523135,
+        "mean": 0.0003999784566985909,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 300 hPa"
+      },
+      {
+        "channel": 23,
+        "min": 2.553021261064714e-07,
+        "max": 0.004848564974963665,
+        "mean": 0.0011423358822260827,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 400 hPa"
+      },
+      {
+        "channel": 24,
+        "min": 5.665741014126979e-07,
+        "max": 0.008274875581264496,
+        "mean": 0.0023351651519381753,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 500 hPa"
+      },
+      {
+        "channel": 25,
+        "min": 1.5122011518542422e-06,
+        "max": 0.01154574565589428,
+        "mean": 0.003972075316899766,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 600 hPa"
+      },
+      {
+        "channel": 26,
+        "min": 2.9573904612334445e-05,
+        "max": 0.014173425734043121,
+        "mean": 0.00596589485454994,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 700 hPa"
+      },
+      {
+        "channel": 27,
+        "min": 0.00014481869584415108,
+        "max": 0.018352853134274483,
+        "mean": 0.010308995260857046,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 850 hPa"
+      },
+      {
+        "channel": 28,
+        "min": 0.00014476316573563963,
+        "max": 0.02055838517844677,
+        "mean": 0.013230896865328154,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 925 hPa"
+      },
+      {
+        "channel": 29,
+        "min": 0.0001445494417566806,
+        "max": 0.024960996583104134,
+        "mean": 0.015820025699213147,
+        "nan_count": 0,
+        "variable": "q (Specific Humidity, kg/kg) at 1000 hPa"
+      },
+      {
+        "channel": 30,
+        "min": -33.85798645019531,
+        "max": 19.211441040039062,
+        "mean": -6.823595384756724,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 50 hPa"
+      },
+      {
+        "channel": 31,
+        "min": -47.0028076171875,
+        "max": 31.862991333007812,
+        "mean": -3.3300613466029367,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 100 hPa"
+      },
+      {
+        "channel": 32,
+        "min": -41.90623474121094,
+        "max": 52.20628356933594,
+        "mean": -0.20618392651279768,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 150 hPa"
+      },
+      {
+        "channel": 33,
+        "min": -29.936813354492188,
+        "max": 58.13386535644531,
+        "mean": 2.119084045290947,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 200 hPa"
+      },
+      {
+        "channel": 34,
+        "min": -33.68376159667969,
+        "max": 53.0703125,
+        "mean": 3.3509848471730947,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 250 hPa"
+      },
+      {
+        "channel": 35,
+        "min": -38.246551513671875,
+        "max": 49.690155029296875,
+        "mean": 3.5606515295803547,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 300 hPa"
+      },
+      {
+        "channel": 36,
+        "min": -43.79766845703125,
+        "max": 40.94609069824219,
+        "mean": 3.1221646380921206,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 400 hPa"
+      },
+      {
+        "channel": 37,
+        "min": -45.21006774902344,
+        "max": 36.895782470703125,
+        "mean": 2.489406917244196,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 500 hPa"
+      },
+      {
+        "channel": 38,
+        "min": -48.22023010253906,
+        "max": 37.71531677246094,
+        "mean": 2.1700253915041685,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 600 hPa"
+      },
+      {
+        "channel": 39,
+        "min": -50.04414367675781,
+        "max": 40.83866882324219,
+        "mean": 1.923408005386591,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 700 hPa"
+      },
+      {
+        "channel": 40,
+        "min": -57.83384704589844,
+        "max": 36.37709045410156,
+        "mean": 1.4307147660292685,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 850 hPa"
+      },
+      {
+        "channel": 41,
+        "min": -58.67524719238281,
+        "max": 44.44975280761719,
+        "mean": 0.7818238414668789,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 925 hPa"
+      },
+      {
+        "channel": 42,
+        "min": -32.100921630859375,
+        "max": 26.984039306640625,
+        "mean": 0.34830244242524105,
+        "nan_count": 0,
+        "variable": "u (Zonal Wind, m/s) at 1000 hPa"
+      },
+      {
+        "channel": 43,
+        "min": -9.647415161132812,
+        "max": 10.869476318359375,
+        "mean": 0.007481534034013748,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 50 hPa"
+      },
+      {
+        "channel": 44,
+        "min": -23.192367553710938,
+        "max": 18.608413696289062,
+        "mean": -0.4626214727759361,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 100 hPa"
+      },
+      {
+        "channel": 45,
+        "min": -36.86296081542969,
+        "max": 28.863677978515625,
+        "mean": -0.08473859913647175,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 150 hPa"
+      },
+      {
+        "channel": 46,
+        "min": -55.73075866699219,
+        "max": 38.67393493652344,
+        "mean": 0.528234156469504,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 200 hPa"
+      },
+      {
+        "channel": 47,
+        "min": -52.853057861328125,
+        "max": 45.670654296875,
+        "mean": 0.3774054354677598,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 250 hPa"
+      },
+      {
+        "channel": 48,
+        "min": -46.72271728515625,
+        "max": 50.55853271484375,
+        "mean": 0.2922024255967699,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 300 hPa"
+      },
+      {
+        "channel": 49,
+        "min": -46.425994873046875,
+        "max": 45.315673828125,
+        "mean": 0.027689939364790916,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 400 hPa"
+      },
+      {
+        "channel": 50,
+        "min": -45.65751647949219,
+        "max": 36.99516296386719,
+        "mean": -0.40677764600453276,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 500 hPa"
+      },
+      {
+        "channel": 51,
+        "min": -45.69081115722656,
+        "max": 39.15684509277344,
+        "mean": -0.3460909555433318,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 600 hPa"
+      },
+      {
+        "channel": 52,
+        "min": -50.0203857421875,
+        "max": 39.1690673828125,
+        "mean": -0.16635058377869427,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 700 hPa"
+      },
+      {
+        "channel": 53,
+        "min": -52.28813171386719,
+        "max": 46.69624328613281,
+        "mean": 0.20053057434658209,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 850 hPa"
+      },
+      {
+        "channel": 54,
+        "min": -56.40254211425781,
+        "max": 51.24394226074219,
+        "mean": 0.6298876737710088,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 925 hPa"
+      },
+      {
+        "channel": 55,
+        "min": -29.961166381835938,
+        "max": 32.31617736816406,
+        "mean": 0.7746592878053585,
+        "nan_count": 0,
+        "variable": "v (Meridional Wind, m/s) at 1000 hPa"
+      },
+      {
+        "channel": 56,
+        "min": 200.0130615234375,
+        "max": 218.26242065429688,
+        "mean": 207.45566622416177,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 50 hPa"
+      },
+      {
+        "channel": 57,
+        "min": 185.6017303466797,
+        "max": 215.99118041992188,
+        "mean": 192.969451268514,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 100 hPa"
+      },
+      {
+        "channel": 58,
+        "min": 201.84988403320312,
+        "max": 219.51853942871094,
+        "mean": 206.59057553609213,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 150 hPa"
+      },
+      {
+        "channel": 59,
+        "min": 213.2924346923828,
+        "max": 228.77166748046875,
+        "mean": 221.09192085266113,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 200 hPa"
+      },
+      {
+        "channel": 60,
+        "min": 222.35240173339844,
+        "max": 242.0009002685547,
+        "mean": 233.17186482747397,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 250 hPa"
+      },
+      {
+        "channel": 61,
+        "min": 227.9044952392578,
+        "max": 252.38430786132812,
+        "mean": 242.95268185933432,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 300 hPa"
+      },
+      {
+        "channel": 62,
+        "min": 241.9185333251953,
+        "max": 267.03009033203125,
+        "mean": 257.58887672424316,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 400 hPa"
+      },
+      {
+        "channel": 63,
+        "min": 254.17755126953125,
+        "max": 275.3836669921875,
+        "mean": 267.98989995320636,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 500 hPa"
+      },
+      {
+        "channel": 64,
+        "min": 262.6499328613281,
+        "max": 284.16094970703125,
+        "mean": 275.68989181518555,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 600 hPa"
+      },
+      {
+        "channel": 65,
+        "min": 269.40924072265625,
+        "max": 292.16937255859375,
+        "mean": 282.9754130045573,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 700 hPa"
+      },
+      {
+        "channel": 66,
+        "min": 273.526611328125,
+        "max": 304.81622314453125,
+        "mean": 291.30421447753906,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 850 hPa"
+      },
+      {
+        "channel": 67,
+        "min": 275.73431396484375,
+        "max": 311.22918701171875,
+        "mean": 294.7292315165202,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 925 hPa"
+      },
+      {
+        "channel": 68,
+        "min": 281.94854736328125,
+        "max": 315.6980285644531,
+        "mean": 299.2615788777669,
+        "nan_count": 0,
+        "variable": "t (Air Temperature, K) at 1000 hPa"
+      }
+    ],
+    "gridsat_profiles": {
+      "0": {
+        "0": {
+          "min": 182.69000244140625,
+          "max": 308.55999755859375,
+          "mean": 277.19459533691406,
+          "nan_fraction": 0.0,
+          "channel_name": "Ch 0: IR (Infrared Window ~11 \u00b5m Brightness Temp, K)"
+        },
+        "1": {
+          "min": 187.38999938964844,
+          "max": 264.44000244140625,
+          "mean": 239.7589569091797,
+          "nan_fraction": 0.16667,
+          "channel_name": "Ch 1: WV (Water Vapor ~6.7 \u00b5m Brightness Temp, K)"
+        },
+        "2": {
+          "min": 0.0,
+          "max": 0.7440000176429749,
+          "mean": 0.04004723118760012,
+          "nan_fraction": 0.33333,
+          "channel_name": "Ch 2: VIS (Visible ~0.65 \u00b5m Reflectance / Albedo, 0 to 1)"
+        }
+      },
+      "6": {
+        "0": {
+          "min": 175.92999267578125,
+          "max": 312.04998779296875,
+          "mean": 273.7076772054036,
+          "nan_fraction": 0.00052,
+          "channel_name": "Ch 0: IR (Infrared Window ~11 \u00b5m Brightness Temp, K)"
+        },
+        "1": {
+          "min": 193.72999572753906,
+          "max": 262.20001220703125,
+          "mean": 234.67029724121093,
+          "nan_fraction": 0.32933,
+          "channel_name": "Ch 1: WV (Water Vapor ~6.7 \u00b5m Brightness Temp, K)"
+        },
+        "2": {
+          "min": 0.0,
+          "max": 0.878000020980835,
+          "mean": 0.3177214711904526,
+          "nan_fraction": 0.00051,
+          "channel_name": "Ch 2: VIS (Visible ~0.65 \u00b5m Reflectance / Albedo, 0 to 1)"
+        }
+      },
+      "12": {
+        "0": {
+          "min": 187.02000427246094,
+          "max": 311.8599853515625,
+          "mean": 268.221674601237,
+          "nan_fraction": 0.00152,
+          "channel_name": "Ch 0: IR (Infrared Window ~11 \u00b5m Brightness Temp, K)"
+        },
+        "1": {
+          "min": 188.92999267578125,
+          "max": 260.4100036621094,
+          "mean": 233.75169881184897,
+          "nan_fraction": 0.22497,
+          "channel_name": "Ch 1: WV (Water Vapor ~6.7 \u00b5m Brightness Temp, K)"
+        },
+        "2": {
+          "min": 0.0,
+          "max": 0.9070000052452087,
+          "mean": 0.24388269862780967,
+          "nan_fraction": 0.24205,
+          "channel_name": "Ch 2: VIS (Visible ~0.65 \u00b5m Reflectance / Albedo, 0 to 1)"
+        }
+      },
+      "18": {
+        "0": {
+          "min": 178.05999755859375,
+          "max": 305.47998046875,
+          "mean": 265.9671147664388,
+          "nan_fraction": 0.0,
+          "channel_name": "Ch 0: IR (Infrared Window ~11 \u00b5m Brightness Temp, K)"
+        },
+        "1": {
+          "min": 173.1199951171875,
+          "max": 259.95001220703125,
+          "mean": 233.52657470703124,
+          "nan_fraction": 0.16667,
+          "channel_name": "Ch 1: WV (Water Vapor ~6.7 \u00b5m Brightness Temp, K)"
+        },
+        "2": {
+          "min": 0.0,
+          "max": 0.009000003337860107,
+          "mean": 0.005834815092384815,
+          "nan_fraction": 0.66609,
+          "channel_name": "Ch 2: VIS (Visible ~0.65 \u00b5m Reflectance / Albedo, 0 to 1)"
+        }
+      }
+    },
+    "preview_files": [
+      {
+        "index": 1,
+        "filename": "preview_1_SI_bruce_mature.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_1_SI_bruce_mature.png",
+        "storm": "BRUCE",
+        "ibtracs_sid": "2013350S08099",
+        "basin": "SI",
+        "iso_time": "2013-12-22 06:00:00",
+        "phase": "mature",
+        "wind_kt": 135.0
+      },
+      {
+        "index": 2,
+        "filename": "preview_2_NI_unnamed_mature.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_2_NI_unnamed_mature.png",
+        "storm": "UNNAMED",
+        "ibtracs_sid": "1982120N11083",
+        "basin": "NI",
+        "iso_time": "1982-05-04 00:00:00",
+        "phase": "mature",
+        "wind_kt": 115.0
+      },
+      {
+        "index": 3,
+        "filename": "preview_3_SI_guambe_developing.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_3_SI_guambe_developing.png",
+        "storm": "GUAMBE",
+        "ibtracs_sid": "2021042S23040",
+        "basin": "SI",
+        "iso_time": "2021-02-17 06:00:00",
+        "phase": "developing",
+        "wind_kt": 35.0
+      },
+      {
+        "index": 4,
+        "filename": "preview_4_NI_mora_developing.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_4_NI_mora_developing.png",
+        "storm": "MORA",
+        "ibtracs_sid": "2017147N14087",
+        "basin": "NI",
+        "iso_time": "2017-05-28 18:00:00",
+        "phase": "developing",
+        "wind_kt": 45.0
+      },
+      {
+        "index": 5,
+        "filename": "preview_5_SI_marian_decaying.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_5_SI_marian_decaying.png",
+        "storm": "MARIAN",
+        "ibtracs_sid": "2021053S13128",
+        "basin": "SI",
+        "iso_time": "2021-03-03 12:00:00",
+        "phase": "decaying",
+        "wind_kt": 50.0
+      },
+      {
+        "index": 6,
+        "filename": "preview_6_SI_savannah_formation.png",
+        "path": "/Users/aksharapaladugu/Downloads/heping/outputs/previews/preview_6_SI_savannah_formation.png",
+        "storm": "SAVANNAH",
+        "ibtracs_sid": "2019067S11115",
+        "basin": "SI",
+        "iso_time": "2019-03-09 00:00:00",
+        "phase": "formation",
+        "wind_kt": null
+      }
+    ]
+  }
+}

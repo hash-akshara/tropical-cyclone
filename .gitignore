@@ -1,0 +1,30 @@
+# OS & Python
+.DS_Store
+__pycache__/
+*.pyc
+*.bak_nov22
+
+# Virtual environments
+venv-torch/
+
+# Raw data & caches (too large for GitHub)
+SETCD*/
+ibtracs.since1980.list.v04r01.csv
+outputs/cache/
+outputs/cache_global/
+outputs/.index_cache/
+outputs/global/
+outputs/models/
+outputs/frozen_global_v0_cnn42_1epoch/
+outputs/previews/
+outputs/previews_lowres/
+outputs/setcd_index.*
+outputs/master_table*.parquet
+outputs/model_table*.parquet
+outputs/intensity_labels*.parquet
+outputs/split_assignment.parquet
+outputs/phase*.parquet
+outputs/phase*.png
+
+# Streamlit local secrets if any
+.streamlit/credentials.toml

@@ -1,0 +1,204 @@
+{
+  "storm": {
+    "sid": "2026319S08201",
+    "name": "XAVIER",
+    "basin": "SP",
+    "basin_name": "South Pacific",
+    "time_utc": "2026-11-17 00:00",
+    "lat": -9.0,
+    "lon": -163.2,
+    "wind_kt": 99.0,
+    "n_fixes": 15
+  },
+  "sources": {
+    "track": "IBTrACS ACTIVE",
+    "weather": "GFS 0.25 2026-11-17 00Z+000h",
+    "ir": "GMGSI_LW/2026/11/17/00/GLOBCOMPLIR_v3r0_blend_s202611170000000_e202611170009599_c202611170033520.nc",
+    "ir_missing_frac": 0.0
+  },
+  "track": [
+    {
+      "time_utc": "2026-11-15 06:00",
+      "lat": -8.4,
+      "lon": -158.9,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-15 09:00",
+      "lat": -8.4,
+      "lon": -159.2,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-15 12:00",
+      "lat": -8.3,
+      "lon": -159.5,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-11-15 15:00",
+      "lat": -8.2,
+      "lon": -159.8,
+      "wind_kt": 37.0
+    },
+    {
+      "time_utc": "2026-11-15 18:00",
+      "lat": -8.1,
+      "lon": -160.1,
+      "wind_kt": 39.0
+    },
+    {
+      "time_utc": "2026-11-15 21:00",
+      "lat": -8.2,
+      "lon": -160.4,
+      "wind_kt": 42.0
+    },
+    {
+      "time_utc": "2026-11-16 00:00",
+      "lat": -8.4,
+      "lon": -160.6,
+      "wind_kt": 45.0
+    },
+    {
+      "time_utc": "2026-11-16 03:00",
+      "lat": -8.4,
+      "lon": -160.8,
+      "wind_kt": 50.0
+    },
+    {
+      "time_utc": "2026-11-16 06:00",
+      "lat": -8.5,
+      "lon": -161.0,
+      "wind_kt": 54.0
+    },
+    {
+      "time_utc": "2026-11-16 09:00",
+      "lat": -8.7,
+      "lon": -161.4,
+      "wind_kt": 57.0
+    },
+    {
+      "time_utc": "2026-11-16 12:00",
+      "lat": -8.8,
+      "lon": -161.8,
+      "wind_kt": 60.0
+    },
+    {
+      "time_utc": "2026-11-16 15:00",
+      "lat": -8.9,
+      "lon": -162.2,
+      "wind_kt": 72.0
+    },
+    {
+      "time_utc": "2026-11-16 18:00",
+      "lat": -8.9,
+      "lon": -162.6,
+      "wind_kt": 84.0
+    },
+    {
+      "time_utc": "2026-11-16 21:00",
+      "lat": -8.9,
+      "lon": -162.9,
+      "wind_kt": 92.0
+    },
+    {
+      "time_utc": "2026-11-17 00:00",
+      "lat": -9.0,
+      "lon": -163.2,
+      "wind_kt": 99.0
+    }
+  ],
+  "ir_crop_file": "2026319S08201_202611170000_ir.npy",
+  "features": {
+    "LAT": -9.0,
+    "LON": -163.2,
+    "hour_sin": 0.0,
+    "hour_cos": 1.0,
+    "doy_sin": -0.6898,
+    "doy_cos": 0.724,
+    "basin_NI": 0.0,
+    "basin_SI": 0.0,
+    "basin_WP": 0.0,
+    "basin_EP": 0.0,
+    "basin_NA": 0.0,
+    "basin_SP": 1.0,
+    "is_sh": 1.0,
+    "current_usa_wind": 99.0,
+    "storm_age_hours": 42.0,
+    "disp_north_prev6h": -11.1139,
+    "disp_east_prev6h": -65.8805,
+    "delta_wind_prev6h": 15.0,
+    "disp_north_prev12h": -22.2278,
+    "disp_east_prev12h": -153.763,
+    "delta_wind_prev12h": 39.0,
+    "disp_north_prev24h": -66.6834,
+    "disp_east_prev24h": -285.8615,
+    "delta_wind_prev24h": 54.0,
+    "shear_mag_kt": 6.46,
+    "shear_u_ms": -1.75,
+    "shear_v_ms": -2.82,
+    "steer_u_ms": -0.4,
+    "steer_v_ms": -0.48,
+    "steer_spd_kt": 1.21,
+    "q700_ring_gkg": 8.52,
+    "min_msl_hpa": 965.75,
+    "max_wind10_kt": 83.39,
+    "mean_wind10_kt": 16.1,
+    "mean_t2m_c": 27.56,
+    "t300_center_c": -24.31,
+    "t300_ring_c": -27.25,
+    "warm_core_k": 2.93,
+    "vort850_peak_1e5s": 275.35,
+    "vort850_cyc_1e5s": 8.25
+  },
+  "forecast": {
+    "+6h": {
+      "lat": -9.142,
+      "lon": -163.678,
+      "approx_radius_km": 24.8,
+      "wind_q10_kt": 99.0,
+      "wind_q50_kt": 104.0,
+      "wind_q90_kt": 119.7
+    },
+    "+12h": {
+      "lat": -9.257,
+      "lon": -163.987,
+      "approx_radius_km": 51.3,
+      "wind_q10_kt": 99.0,
+      "wind_q50_kt": 116.4,
+      "wind_q90_kt": 130.6
+    },
+    "+24h": {
+      "lat": -9.658,
+      "lon": -164.757,
+      "approx_radius_km": 121.2,
+      "wind_q10_kt": 83.6,
+      "wind_q50_kt": 111.5,
+      "wind_q90_kt": 141.5
+    }
+  },
+  "ri_probability": 0.1835,
+  "alert_level": "L3 Urgent",
+  "phase": "developing",
+  "phase_model": "outputs/frozen_global/phase_classifier_m4_full.joblib",
+  "satellite_intensity": {
+    "fusion_intensity_kt": 126.2,
+    "cnn_intensity_kt": 100.1
+  },
+  "model_basin": "SP",
+  "models": "outputs/frozen_global",
+  "model_coverage": {
+    "status": "trained",
+    "note": "Trained on all six basins and checked on 65 held-out South Pacific storms (2,098 time steps, ERA5 + GridSat inputs). At +24 h: track error 153 km (17% better than extending the recent motion); wind error 8.6 kt; the 80% wind range held 81% of the time; rapid-intensification ROC-AUC 0.86.",
+    "storms_tested": 65,
+    "skill_24h": {
+      "m4_track_km": 153.13028635724325,
+      "const_velocity_track_km": 184.8687075300822,
+      "map_wind_mae_kt": 8.567551197913964,
+      "map_wind_bias_kt": -0.2720331779051842,
+      "cqr80_coverage_delta_wind_pct": 81.45100972326104
+    },
+    "source": "outputs/global/phase12_test_skill.json"
+  },
+  "caveat": "Proof of concept: models were trained on ERA5 + GridSat, not GFS + GMGSI. Not for operational use."
+}

@@ -1,0 +1,240 @@
+{
+  "total_setcd_sids": 4150,
+  "direct_matches": 3921,
+  "rescued_matches": 60,
+  "rescued_ni": 5,
+  "rescued_si": 22,
+  "ambiguous_or_conflict_matches": 22,
+  "remaining_unmatched": 147,
+  "target_indian_ocean_storms": 967,
+  "target_indian_ocean_timestamps": 30036,
+  "timestamps_with_ibtracs": 30002,
+  "timestamps_missing_ibtracs": 34,
+  "missing_value_rates": [
+    {
+      "Parameter": "WIND",
+      "Column": "WMO_WIND",
+      "NI_Missing_Pct": 46.57,
+      "SI_Missing_Pct": 23.36,
+      "Averaging_Period": "Variable / Official consensus (typically 10-minute in SI via M\u00e9t\u00e9o-France/BOM; 3-minute in NI via IMD)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "USA_WIND",
+      "NI_Missing_Pct": 21.95,
+      "SI_Missing_Pct": 23.58,
+      "Averaging_Period": "1-minute sustained wind (Joint Typhoon Warning Center / JTWC, NHC)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "NEWDELHI_WIND",
+      "NI_Missing_Pct": 43.5,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "3-minute sustained wind (India Meteorological Department / IMD, RSMC New Delhi)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "REUNION_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 48.0,
+      "Averaging_Period": "10-minute sustained wind (M\u00e9t\u00e9o-France La R\u00e9union, RSMC La R\u00e9union)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "BOM_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 69.97,
+      "Averaging_Period": "10-minute sustained wind (Bureau of Meteorology Australia, TCWC Perth/Darwin)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "TOKYO_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "10-minute sustained wind (Japan Meteorological Agency / JMA, RSMC Tokyo)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "CMA_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "2-minute sustained wind (China Meteorological Administration)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "HKO_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "10-minute sustained wind (Hong Kong Observatory)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "KMA_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "10-minute sustained wind (Korea Meteorological Administration)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "NADI_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "10-minute sustained wind (Fiji Meteorological Service, RSMC Nadi)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "WELLINGTON_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "10-minute sustained wind (MetService New Zealand, TCWC Wellington)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "DS824_WIND",
+      "NI_Missing_Pct": 97.73,
+      "SI_Missing_Pct": 96.9,
+      "Averaging_Period": "Historical / Archive compilation wind (variable periods)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "TD9636_WIND",
+      "NI_Missing_Pct": 85.97,
+      "SI_Missing_Pct": 81.87,
+      "Averaging_Period": "Historical / Archive compilation wind (variable periods)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "TD9635_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Historical / Archive compilation wind (variable periods)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "NEUMANN_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 41.38,
+      "Averaging_Period": "Historical / Archive reanalysis wind (Neumann database)"
+    },
+    {
+      "Parameter": "WIND",
+      "Column": "MLC_WIND",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Historical / Archive reanalysis wind"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "WMO_PRES",
+      "NI_Missing_Pct": 48.42,
+      "SI_Missing_Pct": 24.4,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "USA_PRES",
+      "NI_Missing_Pct": 60.39,
+      "SI_Missing_Pct": 64.29,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "NEWDELHI_PRES",
+      "NI_Missing_Pct": 46.68,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "REUNION_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 49.24,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "BOM_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 70.02,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "TOKYO_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "CMA_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "HKO_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "KMA_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "NADI_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "WELLINGTON_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "DS824_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 98.28,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "TD9636_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "TD9635_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "NEUMANN_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 89.55,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    },
+    {
+      "Parameter": "PRES",
+      "Column": "MLC_PRES",
+      "NI_Missing_Pct": 100.0,
+      "SI_Missing_Pct": 100.0,
+      "Averaging_Period": "Central Pressure (hPa/mb)"
+    }
+  ],
+  "generated_at": "2026-10-16T09:26:40.142589"
+}

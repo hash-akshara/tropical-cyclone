@@ -1,0 +1,19 @@
+{
+  "k2": {
+    "n_clusters": 2,
+    "most_common_cluster": 0,
+    "train_cluster_shares": {
+      "0": 0.5503731343283582,
+      "1": 0.4496268656716418
+    }
+  },
+  "k3": {
+    "n_clusters": 3,
+    "most_common_cluster": 2,
+    "train_cluster_shares": {
+      "0": 0.32649253731343286,
+      "1": 0.30223880597014924,
+      "2": 0.3712686567164179
+    }
+  }
+}

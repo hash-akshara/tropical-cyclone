@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-10-16T22:43:40.695668",
+  "total_cached_rows": 30103,
+  "expected_rows": 30103,
+  "row_count_match": true,
+  "total_cache_size_bytes": 806152647,
+  "total_cache_size_mb": 768.81,
+  "total_cache_size_gb": 0.751,
+  "total_failures": 0,
+  "overall_missingness": {
+    "ir_all_missing_count": 1629,
+    "ir_all_missing_pct": 5.4114,
+    "wv_all_missing_count": 6263,
+    "wv_all_missing_pct": 20.8052
+  },
+  "basin_missingness": {
+    "NI": {
+      "total_rows": 5472,
+      "ir_all_missing": 162,
+      "wv_all_missing": 908,
+      "ir_missing_pct": 2.9605263157894735,
+      "wv_missing_pct": 16.593567251461987
+    },
+    "SI": {
+      "total_rows": 24631,
+      "ir_all_missing": 1467,
+      "wv_all_missing": 5355,
+      "ir_missing_pct": 5.955909220088507,
+      "wv_missing_pct": 21.74089561934148
+    }
+  },
+  "split_missingness": {
+    "test": {
+      "total_rows": 4382,
+      "ir_all_missing": 110,
+      "wv_all_missing": 697,
+      "ir_missing_pct": 2.5102692834322227,
+      "wv_missing_pct": 15.905979005020537
+    },
+    "train": {
+      "total_rows": 21388,
+      "ir_all_missing": 1261,
+      "wv_all_missing": 4543,
+      "ir_missing_pct": 5.895829437067515,
+      "wv_missing_pct": 21.240882737983917
+    },
+    "val": {
+      "total_rows": 4333,
+      "ir_all_missing": 258,
+      "wv_all_missing": 1023,
+      "ir_missing_pct": 5.954304177244404,
+      "wv_missing_pct": 23.6095084237249
+    }
+  },
+  "years_with_missing": {
+    "1980": {
+      "total_rows": 1036,
+      "ir_all_missing": 1036,
+      "wv_all_missing": 1036,
+      "ir_missing_pct": 100.0,
+      "wv_missing_pct": 100.0
+    },
+    "1981": {
+      "total_rows": 702,
+      "ir_all_missing": 291,
+      "wv_all_missing": 697,
+      "ir_missing_pct": 41.452991452991455,
+      "wv_missing_pct": 99.28774928774928
+    },
+    "1982": {
+      "total_rows": 689,
+      "ir_all_missing": 64,
+      "wv_all_missing": 430,
+      "ir_missing_pct": 9.288824383164005,
+      "wv_missing_pct": 62.40928882438317
+    },
+    "1983": {
+      "total_rows": 520,
+      "ir_all_missing": 8,
+      "wv_all_missing": 305,
+      "ir_missing_pct": 1.5384615384615385,
+      "wv_missing_pct": 58.65384615384615
+    },
+    "1984": {
+      "total_rows": 956,
+      "ir_all_missing": 81,
+      "wv_all_missing": 536,
+      "ir_missing_pct": 8.472803347280335,
+      "wv_missing_pct": 56.06694560669456
+    },
+    "1985": {
+      "total_rows": 834,
+      "ir_all_missing": 21,
+      "wv_all_missing": 483,
+      "ir_missing_pct": 2.5179856115107913,
+      "wv_missing_pct": 57.9136690647482
+    },
+    "1986": {
+      "total_rows": 735,
+      "ir_all_missing": 45,
+      "wv_all_missing": 382,
+      "ir_missing_pct": 6.122448979591836,
+      "wv_missing_pct": 51.97278911564626
+    },
+    "1987": {
+      "total_rows": 770,
+      "ir_all_missing": 14,
+      "wv_all_missing": 276,
+      "ir_missing_pct": 1.8181818181818181,
+      "wv_missing_pct": 35.84415584415584
+    },
+    "1988": {
+      "total_rows": 665,
+      "ir_all_missing": 37,
+      "wv_all_missing": 290,
+      "ir_missing_pct": 5.56390977443609,
+      "wv_missing_pct": 43.609022556390975
+    },
+    "1989": {
+      "total_rows": 916,
+      "ir_all_missing": 7,
+      "wv_all_missing": 416,
+      "ir_missing_pct": 0.7641921397379913,
+      "wv_missing_pct": 45.414847161572055
+    },
+    "1990": {
+      "total_rows": 888,
+      "ir_all_missing": 4,
+      "wv_all_missing": 523,
+      "ir_missing_pct": 0.45045045045045046,
+      "wv_missing_pct": 58.8963963963964
+    },
+    "1991": {
+      "total_rows": 887,
+      "ir_all_missing": 0,
+      "wv_all_missing": 353,
+      "ir_missing_pct": 0.0,
+      "wv_missing_pct": 39.79706877113867
+    },
+    "1992": {
+      "total_rows": 874,
+      "ir_all_missing": 2,
+      "wv_all_missing": 390,
+      "ir_missing_pct": 0.2288329519450801,
+      "wv_missing_pct": 44.62242562929062
+    },
+    "1993": {
+      "total_rows": 433,
+      "ir_all_missing": 3,
+      "wv_all_missing": 130,
+      "ir_missing_pct": 0.6928406466512702,
+      "wv_missing_pct": 30.023094688221708
+    },
+    "2003": {
+      "total_rows": 1002,
+      "ir_all_missing": 2,
+      "wv_all_missing": 2,
+      "ir_missing_pct": 0.19960079840319359,
+      "wv_missing_pct": 0.19960079840319359
+    },
+    "2004": {
+      "total_rows": 859,
+      "ir_all_missing": 2,
+      "wv_all_missing": 2,
+      "ir_missing_pct": 0.23282887077997672,
+      "wv_missing_pct": 0.23282887077997672
+    },
+    "2007": {
+      "total_rows": 851,
+      "ir_all_missing": 1,
+      "wv_all_missing": 1,
+      "ir_missing_pct": 0.11750881316098707,
+      "wv_missing_pct": 0.11750881316098707
+    },
+    "2008": {
+      "total_rows": 823,
+      "ir_all_missing": 11,
+      "wv_all_missing": 11,
+      "ir_missing_pct": 1.336573511543135,
+      "wv_missing_pct": 1.336573511543135
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "mean": {
+    "shear_mag_kt": 17.0654737506133,
+    "shear_u_ms": 2.060595640288778,
+    "shear_v_ms": -0.31971066096586526,
+    "steer_u_ms": -0.6683398051447397,
+    "steer_v_ms": 0.8901682203686829,
+    "steer_spd_kt": 9.77801696222051,
+    "q700_ring_gkg": 6.880369664260181,
+    "min_msl_hpa": 998.7475172075419,
+    "max_wind10_kt": 31.643704352702038,
+    "mean_wind10_kt": 12.63977612672601,
+    "mean_t2m_c": 25.63546688161492,
+    "t300_center_c": -28.626887923179364,
+    "warm_core_k": 1.5879911684306443,
+    "vort850_cyc_1e5s": 7.46110829186234,
+    "vort850_peak_1e5s": 45.281089927805425
+  },
+  "std": {
+    "shear_mag_kt": 10.673001879612979,
+    "shear_u_ms": 8.278486119818208,
+    "shear_v_ms": 5.860229884129031,
+    "steer_u_ms": 4.868137205832586,
+    "steer_v_ms": 3.4843510737759518,
+    "steer_spd_kt": 6.67006593974578,
+    "q700_ring_gkg": 1.4095046260599784,
+    "min_msl_hpa": 11.504284045400945,
+    "max_wind10_kt": 9.9360948031399,
+    "mean_wind10_kt": 3.595638803121267,
+    "mean_t2m_c": 2.4042531852012403,
+    "t300_center_c": 3.1152735730650094,
+    "warm_core_k": 1.5980253296996516,
+    "vort850_cyc_1e5s": 4.001477369983603,
+    "vort850_peak_1e5s": 32.19554378162251
+  },
+  "features": [
+    "shear_mag_kt",
+    "shear_u_ms",
+    "shear_v_ms",
+    "steer_u_ms",
+    "steer_v_ms",
+    "steer_spd_kt",
+    "q700_ring_gkg",
+    "min_msl_hpa",
+    "max_wind10_kt",
+    "mean_wind10_kt",
+    "mean_t2m_c",
+    "t300_center_c",
+    "warm_core_k",
+    "vort850_cyc_1e5s",
+    "vort850_peak_1e5s"
+  ]
+}

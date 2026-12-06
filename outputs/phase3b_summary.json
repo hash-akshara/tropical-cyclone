@@ -1,0 +1,21 @@
+{
+  "duplicates_dropped": 1,
+  "conflicts_diff_crc_kept": 32,
+  "unique_extensions_added": 67,
+  "emma_timestamps_added": 53,
+  "ni_2002_timestamps_added": 14,
+  "updated_ni_storms": 282,
+  "updated_ni_timestamps": 5477,
+  "updated_si_storms": 685,
+  "updated_si_timestamps": 24658,
+  "total_io_timestamps_v2": 30135,
+  "sp_basin_rows_count": 315,
+  "missing_storms_normal_years_breakdown": {
+    "TD (< 34 kt)": 54,
+    "TS (34-63 kt)": 16,
+    "C3-C5 (>= 96 kt)": 4,
+    "C1-C2 (64-95 kt)": 3,
+    "Unknown / Unreported": 1
+  },
+  "generated_at": "2026-10-16T10:44:57.899353"
+}

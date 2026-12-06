@@ -1,0 +1,170 @@
+{
+  "description": "Live satellite intensity correction: calibrated_kt = intercept + sum(coef * input). Inputs are the frozen Fusion ensemble wind on GMGSI + GFS, and two GFS storm features.",
+  "inputs": [
+    "fusion_kt",
+    "gfs_max_wind10_kt",
+    "gfs_min_msl_hpa"
+  ],
+  "coef": [
+    0.54049,
+    0.198965,
+    -0.490339
+  ],
+  "intercept": 496.1089,
+  "min_kt": 15.0,
+  "range80_offsets_kt": [
+    -9.8,
+    9.6
+  ],
+  "fitted_on": {
+    "fixes": 1168,
+    "storms": 85,
+    "from": "2023-01-01",
+    "to": "2026-09-24",
+    "basins": [
+      "NI",
+      "SI"
+    ],
+    "label": "IBTrACS USA_WIND (JTWC 1-min)",
+    "sources": "NOAA GMGSI LW + GFS 0.25 analysis"
+  },
+  "validation": {
+    "all": {
+      "raw_fusion": {
+        "n": 1168,
+        "mae_kt": 8.14,
+        "bias_kt": 4.47,
+        "rmse_kt": 10.79,
+        "stage4_accuracy": 0.755
+      },
+      "calibrated_cv": {
+        "n": 1168,
+        "mae_kt": 6.2,
+        "bias_kt": -0.01,
+        "rmse_kt": 8.56,
+        "stage4_accuracy": 0.794
+      },
+      "raw_cnn": {
+        "n": 1168,
+        "mae_kt": 11.22,
+        "bias_kt": -6.14,
+        "rmse_kt": 15.9,
+        "stage4_accuracy": 0.591
+      }
+    },
+    "TD <=34 kt": {
+      "raw_fusion": {
+        "n": 325,
+        "mae_kt": 6.03,
+        "bias_kt": 5.29,
+        "rmse_kt": 8.98,
+        "stage4_accuracy": 0.803
+      },
+      "calibrated_cv": {
+        "n": 325,
+        "mae_kt": 4.95,
+        "bias_kt": 2.59,
+        "rmse_kt": 8.05,
+        "stage4_accuracy": 0.868
+      }
+    },
+    "TS 35-63 kt": {
+      "raw_fusion": {
+        "n": 550,
+        "mae_kt": 7.97,
+        "bias_kt": 4.5,
+        "rmse_kt": 10.21,
+        "stage4_accuracy": 0.716
+      },
+      "calibrated_cv": {
+        "n": 550,
+        "mae_kt": 5.61,
+        "bias_kt": 0.38,
+        "rmse_kt": 7.2,
+        "stage4_accuracy": 0.771
+      }
+    },
+    "C1-2 64-95 kt": {
+      "raw_fusion": {
+        "n": 191,
+        "mae_kt": 10.52,
+        "bias_kt": 4.47,
+        "rmse_kt": 13.09,
+        "stage4_accuracy": 0.717
+      },
+      "calibrated_cv": {
+        "n": 191,
+        "mae_kt": 7.81,
+        "bias_kt": -1.35,
+        "rmse_kt": 9.88,
+        "stage4_accuracy": 0.743
+      }
+    },
+    "C3-5 >=96 kt": {
+      "raw_fusion": {
+        "n": 102,
+        "mae_kt": 11.35,
+        "bias_kt": 1.75,
+        "rmse_kt": 13.88,
+        "stage4_accuracy": 0.882
+      },
+      "calibrated_cv": {
+        "n": 102,
+        "mae_kt": 10.34,
+        "bias_kt": -7.93,
+        "rmse_kt": 13.07,
+        "stage4_accuracy": 0.775
+      }
+    },
+    "NI": {
+      "raw_fusion": {
+        "n": 182,
+        "mae_kt": 8.5,
+        "bias_kt": 5.89,
+        "rmse_kt": 11.44,
+        "stage4_accuracy": 0.725
+      },
+      "calibrated_cv": {
+        "n": 182,
+        "mae_kt": 6.99,
+        "bias_kt": 2.84,
+        "rmse_kt": 9.75,
+        "stage4_accuracy": 0.764
+      }
+    },
+    "SI": {
+      "raw_fusion": {
+        "n": 986,
+        "mae_kt": 8.08,
+        "bias_kt": 4.21,
+        "rmse_kt": 10.67,
+        "stage4_accuracy": 0.761
+      },
+      "calibrated_cv": {
+        "n": 986,
+        "mae_kt": 6.06,
+        "bias_kt": -0.54,
+        "rmse_kt": 8.33,
+        "stage4_accuracy": 0.799
+      }
+    },
+    "holdout_2026": {
+      "storms": 15,
+      "raw_fusion": {
+        "n": 152,
+        "mae_kt": 8.32,
+        "bias_kt": 4.37,
+        "rmse_kt": 11.03,
+        "stage4_accuracy": 0.763
+      },
+      "calibrated": {
+        "n": 152,
+        "mae_kt": 5.8,
+        "bias_kt": -1.13,
+        "rmse_kt": 7.42,
+        "stage4_accuracy": 0.809
+      }
+    }
+  },
+  "frozen_models_unchanged": true
+}

@@ -1,0 +1,152 @@
+{
+  "integrity_test_2022": "PASSED (0 corrupt entries)",
+  "depressed_coverage_seasons": [
+    [
+      1982,
+      65.0,
+      26,
+      40
+    ],
+    [
+      1983,
+      71.4,
+      15,
+      21
+    ],
+    [
+      1985,
+      73.0,
+      27,
+      37
+    ],
+    [
+      1988,
+      80.8,
+      21,
+      26
+    ],
+    [
+      1989,
+      76.7,
+      23,
+      30
+    ],
+    [
+      1994,
+      0.0,
+      0,
+      28
+    ],
+    [
+      1995,
+      0.0,
+      0,
+      23
+    ],
+    [
+      2009,
+      0.0,
+      0,
+      26
+    ],
+    [
+      2010,
+      0.0,
+      0,
+      21
+    ],
+    [
+      2018,
+      0.0,
+      0,
+      28
+    ],
+    [
+      2022,
+      36.8,
+      14,
+      38
+    ]
+  ],
+  "missing_2022_storms_count": 24,
+  "weak_rescued_matches_count": 7,
+  "conflict_folders_count": 20,
+  "multiples_of_5_share": {
+    "global": 99.97,
+    "NI": 100.0,
+    "SI": 99.97
+  },
+  "rapid_intensification": {
+    "NI_timestamps": 167,
+    "NI_storms": 39,
+    "SI_timestamps": 847,
+    "SI_storms": 208
+  },
+  "gap_distribution": {
+    "NI": {
+      "First fifth (0-20% life)": {
+        "Total_Points": 1198,
+        "Missing_Points": 293,
+        "Gap_Rate_Within_Quintile": 24.46,
+        "Share_of_Total_Gaps": 24.46
+      },
+      "Second fifth (20-40% life)": {
+        "Total_Points": 1097,
+        "Missing_Points": 231,
+        "Gap_Rate_Within_Quintile": 21.06,
+        "Share_of_Total_Gaps": 19.28
+      },
+      "Middle fifth (40-60% life)": {
+        "Total_Points": 1091,
+        "Missing_Points": 210,
+        "Gap_Rate_Within_Quintile": 19.25,
+        "Share_of_Total_Gaps": 17.53
+      },
+      "Fourth fifth (60-80% life)": {
+        "Total_Points": 1097,
+        "Missing_Points": 226,
+        "Gap_Rate_Within_Quintile": 20.6,
+        "Share_of_Total_Gaps": 18.86
+      },
+      "Last fifth (80-100% life)": {
+        "Total_Points": 975,
+        "Missing_Points": 238,
+        "Gap_Rate_Within_Quintile": 24.41,
+        "Share_of_Total_Gaps": 19.87
+      }
+    },
+    "SI": {
+      "First fifth (0-20% life)": {
+        "Total_Points": 5146,
+        "Missing_Points": 1583,
+        "Gap_Rate_Within_Quintile": 30.76,
+        "Share_of_Total_Gaps": 27.71
+      },
+      "Second fifth (20-40% life)": {
+        "Total_Points": 4865,
+        "Missing_Points": 549,
+        "Gap_Rate_Within_Quintile": 11.28,
+        "Share_of_Total_Gaps": 9.61
+      },
+      "Middle fifth (40-60% life)": {
+        "Total_Points": 4857,
+        "Missing_Points": 458,
+        "Gap_Rate_Within_Quintile": 9.43,
+        "Share_of_Total_Gaps": 8.02
+      },
+      "Fourth fifth (60-80% life)": {
+        "Total_Points": 4826,
+        "Missing_Points": 883,
+        "Gap_Rate_Within_Quintile": 18.3,
+        "Share_of_Total_Gaps": 15.46
+      },
+      "Last fifth (80-100% life)": {
+        "Total_Points": 4535,
+        "Missing_Points": 2239,
+        "Gap_Rate_Within_Quintile": 49.37,
+        "Share_of_Total_Gaps": 39.2
+      }
+    }
+  },
+  "generated_at": "2026-10-16T10:32:56.621814"
+}

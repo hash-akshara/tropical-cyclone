@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-10-16T12:02:45.808422",
+  "target_zip": "1983.zip",
+  "cached_rows": 377,
+  "total_model_rows": 30103,
+  "performance": {
+    "total_elapsed_sec": 2.41,
+    "time_per_timestamp_ms": 6.38,
+    "projected_total_time_min": 3.2,
+    "peak_memory_mb": 210.23
+  },
+  "disk_footprint": {
+    "this_zip_cache_bytes": 10110851,
+    "this_zip_cache_mb": 9.64,
+    "bytes_per_timestamp": 26819.2,
+    "projected_total_cache_mb": 769.9,
+    "projected_total_cache_gb": 0.752
+  },
+  "qc_checks": {
+    "row_count_matched": true,
+    "spot_checks": [
+      {
+        "row_idx": 286,
+        "storm": "NAOMI",
+        "iso_time": "1983-04-27 18:00:00",
+        "max_difference_k": 0.0
+      },
+      {
+        "row_idx": 258,
+        "storm": "NAOMI",
+        "iso_time": "1983-04-20 18:00:00",
+        "max_difference_k": 0.0
+      },
+      {
+        "row_idx": 262,
+        "storm": "NAOMI",
+        "iso_time": "1983-04-21 18:00:00",
+        "max_difference_k": 0.0
+      }
+    ],
+    "zero_nans_verified": true,
+    "shapes_and_dtypes_verified": true,
+    "wv_all_missing_overall_count": 192,
+    "wv_all_missing_overall_share": 0.5093,
+    "wv_all_missing_by_year": {
+      "1982": {
+        "missing": 7,
+        "total": 116,
+        "share_pct": 6.03
+      },
+      "1983": {
+        "missing": 185,
+        "total": 261,
+        "share_pct": 70.88
+      }
+    },
+    "ir_all_missing_overall_count": 9,
+    "ir_all_missing_overall_share": 0.0239,
+    "ir_all_missing_by_year": {
+      "1982": {
+        "missing": 2,
+        "total": 116,
+        "share_pct": 1.72
+      },
+      "1983": {
+        "missing": 7,
+        "total": 261,
+        "share_pct": 2.68
+      }
+    },
+    "failed_timestamps_count": 0
+  }
+}

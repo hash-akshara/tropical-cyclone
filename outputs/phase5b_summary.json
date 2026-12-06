@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-10-16T11:53:39.391891",
+  "target_zip": "2022_0 copy.zip",
+  "cached_rows": 312,
+  "total_model_rows": 30103,
+  "performance": {
+    "total_elapsed_sec": 1.21,
+    "time_per_timestamp_ms": 3.88,
+    "projected_total_time_min": 1.94,
+    "peak_memory_mb": 189.64
+  },
+  "disk_footprint": {
+    "this_zip_cache_bytes": 8369106,
+    "this_zip_cache_mb": 7.98,
+    "bytes_per_timestamp": 26824.1,
+    "projected_total_cache_mb": 770.1,
+    "projected_total_cache_gb": 0.752
+  },
+  "qc_checks": {
+    "row_count_matched": true,
+    "spot_checks": [
+      {
+        "row_idx": 228,
+        "storm": "BILLY",
+        "iso_time": "2022-03-15 06:00:00",
+        "max_difference_k": 0.0
+      },
+      {
+        "row_idx": 9,
+        "storm": "PADDY",
+        "iso_time": "2021-11-21 12:00:00",
+        "max_difference_k": 0.0
+      },
+      {
+        "row_idx": 57,
+        "storm": "TERATAI",
+        "iso_time": "2021-12-07 12:00:00",
+        "max_difference_k": 0.0
+      }
+    ],
+    "zero_nans_verified": true,
+    "wv_missing_share_overall": 0.0,
+    "wv_missing_share_by_year": {
+      "2021": 0.0,
+      "2022": 0.0
+    },
+    "failed_timestamps_count": 0
+  }
+}

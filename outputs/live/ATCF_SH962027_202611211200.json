@@ -1,0 +1,229 @@
+{
+  "storm": {
+    "sid": "ATCF_SH962027",
+    "name": "Invest 96S",
+    "basin": "SI",
+    "basin_name": "South Indian Ocean",
+    "time_utc": "2026-11-21 12:00",
+    "lat": -11.9,
+    "lon": 91.10000000000002,
+    "wind_kt": 25.0,
+    "n_fixes": 22
+  },
+  "sources": {
+    "track": "JTWC best track (ATCF b-deck via UCAR RAL); not in IBTrACS ACTIVE yet; invest = disturbance being watched, not yet a cyclone",
+    "weather": "GFS 0.25 2026-11-21 12Z+000h",
+    "ir": "GMGSI_LW/2026/11/21/12/GLOBCOMPLIR_v3r0_blend_s202611211200000_e202611211209599_c202611211233435.nc",
+    "ir_missing_frac": 0.0
+  },
+  "track": [
+    {
+      "time_utc": "2026-11-16 06:00",
+      "lat": -1.4,
+      "lon": 92.19999999999999,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-16 12:00",
+      "lat": -1.2,
+      "lon": 91.39999999999998,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-16 18:00",
+      "lat": -2.3,
+      "lon": 91.19999999999999,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-17 00:00",
+      "lat": -3.6,
+      "lon": 90.60000000000002,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-17 06:00",
+      "lat": -4.6,
+      "lon": 90.10000000000002,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-17 12:00",
+      "lat": -5.3,
+      "lon": 90.0,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-17 18:00",
+      "lat": -6.2,
+      "lon": 89.69999999999999,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-18 00:00",
+      "lat": -6.6,
+      "lon": 89.60000000000002,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-18 06:00",
+      "lat": -7.0,
+      "lon": 88.69999999999999,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-18 12:00",
+      "lat": -7.3,
+      "lon": 88.60000000000002,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-18 18:00",
+      "lat": -7.5,
+      "lon": 88.39999999999998,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-19 00:00",
+      "lat": -8.1,
+      "lon": 88.30000000000001,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-19 06:00",
+      "lat": -8.6,
+      "lon": 88.10000000000002,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-19 12:00",
+      "lat": -9.0,
+      "lon": 89.0,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-19 18:00",
+      "lat": -9.1,
+      "lon": 89.39999999999998,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-20 00:00",
+      "lat": -9.5,
+      "lon": 89.39999999999998,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-20 06:00",
+      "lat": -10.1,
+      "lon": 89.60000000000002,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-20 12:00",
+      "lat": -10.4,
+      "lon": 90.19999999999999,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-20 18:00",
+      "lat": -10.8,
+      "lon": 90.39999999999998,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-21 00:00",
+      "lat": -11.1,
+      "lon": 90.80000000000001,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-11-21 06:00",
+      "lat": -11.5,
+      "lon": 90.89999999999998,
+      "wind_kt": 25.0
+    },
+    {
+      "time_utc": "2026-11-21 12:00",
+      "lat": -11.9,
+      "lon": 91.10000000000002,
+      "wind_kt": 25.0
+    }
+  ],
+  "ir_crop_file": "ATCF_SH962027_202611211200_ir.npy",
+  "features": {
+    "LAT": -11.9,
+    "LON": 91.1,
+    "hour_sin": 0.0,
+    "hour_cos": -1.0,
+    "doy_sin": -0.6384,
+    "doy_cos": 0.7697,
+    "is_si": 1.0,
+    "current_usa_wind": 25.0,
+    "storm_age_hours": 126.0,
+    "disp_north_prev6h": -44.4556,
+    "disp_east_prev6h": 21.7816,
+    "delta_wind_prev6h": 0.0,
+    "disp_north_prev12h": -88.9112,
+    "disp_east_prev12h": 32.718,
+    "delta_wind_prev12h": -5.0,
+    "disp_north_prev24h": -166.7085,
+    "disp_east_prev24h": 98.3818,
+    "delta_wind_prev24h": 0.0,
+    "shear_mag_kt": 22.54,
+    "shear_u_ms": 11.6,
+    "shear_v_ms": 0.01,
+    "steer_u_ms": 3.87,
+    "steer_v_ms": -2.23,
+    "steer_spd_kt": 8.69,
+    "q700_ring_gkg": 7.08,
+    "min_msl_hpa": 1006.42,
+    "max_wind10_kt": 31.7,
+    "mean_wind10_kt": 15.34,
+    "mean_t2m_c": 26.07,
+    "t300_center_c": -27.74,
+    "t300_ring_c": -28.64,
+    "warm_core_k": 0.9,
+    "vort850_1e5s": -6.22,
+    "vort850_peak_1e5s": 41.14
+  },
+  "forecast": {
+    "+6h": {
+      "lat": -12.313,
+      "lon": 91.303,
+      "approx_radius_km": 27.9,
+      "wind_q10_kt": 22.2,
+      "wind_q50_kt": 25.0,
+      "wind_q90_kt": 25.9
+    },
+    "+12h": {
+      "lat": -12.639,
+      "lon": 91.365,
+      "approx_radius_km": 65.1,
+      "wind_q10_kt": 21.2,
+      "wind_q50_kt": 25.0,
+      "wind_q90_kt": 27.3
+    },
+    "+24h": {
+      "lat": -13.212,
+      "lon": 91.425,
+      "approx_radius_km": 131.7,
+      "wind_q10_kt": 21.2,
+      "wind_q50_kt": 25.8,
+      "wind_q90_kt": 28.8
+    }
+  },
+  "ri_probability": 0.0045,
+  "alert_level": "None",
+  "phase": "mature",
+  "phase_model": "outputs/frozen_v2/phase_classifier_m4_full.joblib",
+  "satellite_intensity": {
+    "fusion_intensity_kt": 30.3,
+    "cnn_intensity_kt": 29.7
+  },
+  "model_coverage": {
+    "status": "trained",
+    "note": "Region the models were trained on (Indian Ocean)."
+  },
+  "caveat": "Proof of concept: models were trained on ERA5 + GridSat, not GFS + GMGSI. Not for operational use."
+}

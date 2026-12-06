@@ -1,0 +1,160 @@
+{
+  "storm": {
+    "sid": "ATCF_SH062027",
+    "name": "Xavier",
+    "basin": "SP",
+    "basin_name": "South Pacific",
+    "time_utc": "2026-12-05 12:00",
+    "lat": -10.9,
+    "lon": 167.3,
+    "wind_kt": 25.0,
+    "n_fixes": 9
+  },
+  "sources": {
+    "track": "JTWC best track (ATCF b-deck via UCAR RAL); not in IBTrACS ACTIVE yet",
+    "weather": "GFS 0.25 2026-12-05 12Z+000h",
+    "ir": "GMGSI_LW/2026/12/05/12/GLOBCOMPLIR_v3r0_blend_s202612051200000_e202612051209599_c202612051233433.nc",
+    "ir_missing_frac": 0.0
+  },
+  "track": [
+    {
+      "time_utc": "2026-12-03 12:00",
+      "lat": -10.2,
+      "lon": 175.39999999999998,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-12-03 18:00",
+      "lat": -10.6,
+      "lon": 174.89999999999998,
+      "wind_kt": 40.0
+    },
+    {
+      "time_utc": "2026-12-04 00:00",
+      "lat": -10.7,
+      "lon": 174.0,
+      "wind_kt": 45.0
+    },
+    {
+      "time_utc": "2026-12-04 06:00",
+      "lat": -11.0,
+      "lon": 172.60000000000002,
+      "wind_kt": 40.0
+    },
+    {
+      "time_utc": "2026-12-04 12:00",
+      "lat": -11.2,
+      "lon": 171.5,
+      "wind_kt": 40.0
+    },
+    {
+      "time_utc": "2026-12-04 18:00",
+      "lat": -11.4,
+      "lon": 170.8,
+      "wind_kt": 40.0
+    },
+    {
+      "time_utc": "2026-12-05 00:00",
+      "lat": -11.0,
+      "lon": 169.0,
+      "wind_kt": 35.0
+    },
+    {
+      "time_utc": "2026-12-05 06:00",
+      "lat": -10.6,
+      "lon": 168.2,
+      "wind_kt": 30.0
+    },
+    {
+      "time_utc": "2026-12-05 12:00",
+      "lat": -10.9,
+      "lon": 167.3,
+      "wind_kt": 25.0
+    }
+  ],
+  "ir_crop_file": "ATCF_SH062027_202612051200_ir.npy",
+  "features": {
+    "LAT": -10.9,
+    "LON": 167.3,
+    "hour_sin": 0.0,
+    "hour_cos": -1.0,
+    "doy_sin": -0.4364,
+    "doy_cos": 0.8998,
+    "is_si": 1.0,
+    "current_usa_wind": 25.0,
+    "storm_age_hours": 48.0,
+    "disp_north_prev6h": -33.3417,
+    "disp_east_prev6h": -98.3182,
+    "delta_wind_prev6h": -5.0,
+    "disp_north_prev12h": 11.1139,
+    "disp_east_prev12h": -185.465,
+    "delta_wind_prev12h": -10.0,
+    "disp_north_prev24h": 33.3417,
+    "disp_east_prev24h": -457.894,
+    "delta_wind_prev24h": -15.0,
+    "shear_mag_kt": 15.59,
+    "shear_u_ms": 4.88,
+    "shear_v_ms": -6.36,
+    "steer_u_ms": -1.52,
+    "steer_v_ms": 0.61,
+    "steer_spd_kt": 3.19,
+    "q700_ring_gkg": 8.49,
+    "min_msl_hpa": 1005.02,
+    "max_wind10_kt": 34.93,
+    "mean_wind10_kt": 13.04,
+    "mean_t2m_c": 27.74,
+    "t300_center_c": -27.57,
+    "t300_ring_c": -27.79,
+    "warm_core_k": 0.23,
+    "vort850_1e5s": -5.55,
+    "vort850_peak_1e5s": 60.42
+  },
+  "forecast": {
+    "+6h": {
+      "lat": -11.106,
+      "lon": 166.534,
+      "approx_radius_km": 34.1,
+      "wind_q10_kt": 19.7,
+      "wind_q50_kt": 25.0,
+      "wind_q90_kt": 25.8
+    },
+    "+12h": {
+      "lat": -11.279,
+      "lon": 166.054,
+      "approx_radius_km": 70.9,
+      "wind_q10_kt": 19.4,
+      "wind_q50_kt": 25.0,
+      "wind_q90_kt": 28.9
+    },
+    "+24h": {
+      "lat": -11.435,
+      "lon": 164.846,
+      "approx_radius_km": 169.9,
+      "wind_q10_kt": 22.4,
+      "wind_q50_kt": 25.4,
+      "wind_q90_kt": 35.5
+    }
+  },
+  "ri_probability": 0.0103,
+  "alert_level": "None",
+  "phase": "decaying",
+  "phase_model": "outputs/frozen_v2/phase_classifier_m4_full.joblib",
+  "satellite_intensity": {
+    "fusion_intensity_kt": 26.9,
+    "cnn_intensity_kt": 25.1
+  },
+  "model_coverage": {
+    "status": "tested_weaker",
+    "note": "TESTED, LOWER SKILL: the models were trained on Indian Ocean storms and checked on 434 past South Pacific storms (14,367 time steps, same ERA5 + GridSat inputs as training). At +24 h: track error 165 km (Indian Ocean 130 km); wind error 9.8 kt (Indian Ocean 8.2 kt), forecasts run 4 kt too low; the 80% wind range held 79% of the time; rapid-intensification ROC-AUC 0.83 (Indian Ocean 0.86).",
+    "storms_tested": 434,
+    "skill_24h": {
+      "m4_track_km": 164.67530815576526,
+      "const_velocity_track_km": 185.40807378883343,
+      "map_wind_mae_kt": 9.799785949247994,
+      "map_wind_bias_kt": -4.34223756782484,
+      "cqr80_coverage_delta_wind_pct": 79.24750777146532
+    },
+    "source": "outputs/cross_basin/basin_skill.json"
+  },
+  "caveat": "Proof of concept: models were trained on ERA5 + GridSat, not GFS + GMGSI. Not for operational use."
+}
