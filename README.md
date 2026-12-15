@@ -179,3 +179,4 @@ PROJECT_CONTEXT.md          Scope, data verification and engineering rules
 - The intensity networks' saved epoch was chosen on validation MAE, so validation intensity scores are optimistic.
 - The original `phase_classifier_m4_full.joblib` in `outputs/frozen/` had a feature-join bug; `outputs/frozen_v2/` holds the corrected refit. See `FREEZE_MANIFEST.md` section 6.
 - Forecasts stop at +24 h, and there is no genesis (formation) forecast yet.
+**[Open the live demo](https://hash-akshara.github.io/tropical-cyclone/outputs/live/index.html)**
