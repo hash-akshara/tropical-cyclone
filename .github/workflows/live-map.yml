@@ -1,0 +1,75 @@
+name: Update live cyclone map
+
+# Rebuilds the map from current storm data and publishes it to GitHub Pages.
+# If a run fails, the last good version of the site stays online.
+
+on:
+  schedule:
+    - cron: "23 3,9,15,21 * * *"   # every 6 hours (UTC), after new storm positions are posted
+  workflow_dispatch:               # adds a "Run workflow" button
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}outputs/live/index.html
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install libraries
+        run: >
+          pip install --no-cache-dir
+          numpy==2.5.4 pandas==3.0.6 pyarrow==26.0.0 scikit-learn==1.9.1 scipy==1.18.1
+          joblib==1.6.0 matplotlib==3.11.2 xarray==2026.9.0 cfgrib==0.9.15.1 eccodes==2.50.0
+          netCDF4==1.7.5.1.post1 certifi torch==2.14.1
+
+      - name: Build the map
+        run: |
+          set -o pipefail
+          rm -f outputs/live/index.html outputs/live/map.html outputs/live/latest.json
+          python live_map.py 2>&1 | tee live.log
+
+      - name: Check the result
+        run: |
+          python - <<'PY'
+          import datetime, json, re, sys
+          log = open("live.log", encoding="utf-8").read()
+          expected = int(re.search(r"(\d+) storm\(s\) on the map", log).group(1))
+          built = len(json.load(open("outputs/live/latest.json"))["storms"])
+          print(f"Storms found: {expected}, on the map: {built}")
+          if expected and not built:
+              sys.exit("Storms are active but none could be processed. Keeping the old site.")
+          year = datetime.datetime.now(datetime.timezone.utc).year
+          if not expected and f"best tracks for {year} " in log:
+              sys.exit("The storm list was unreachable, so 'no storms' cannot be trusted. Keeping the old site.")
+          if "Basin cloud layer skipped" in log:
+              sys.exit("The satellite cloud image is missing. Keeping the old site.")
+          PY
+
+      - name: Collect the site files
+        run: |
+          mkdir -p _site/outputs/live
+          cp outputs/live/index.html outputs/live/map.html outputs/live/latest.json _site/outputs/live/
+          echo '<!doctype html><meta charset="utf-8"><title>Indian Ocean Cyclone AI</title><meta http-equiv="refresh" content="0; url=outputs/live/index.html"><a href="outputs/live/index.html">Open Indian Ocean Cyclone AI</a>' > _site/index.html
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
