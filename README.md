@@ -50,6 +50,20 @@ Frozen artifacts live in:
 
 ## Results
 
+### Held-out test storms
+
+146 Indian Ocean storms that were never used for training or model choices (mean errors):
+
+| Horizon | Track error | Constant velocity | Skill | Wind MAE | Persistence | Skill | Wind 80% range coverage |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| +6 h | 30.8 km | 34.1 km | 9.7% | 3.0 kt | 3.6 kt | 16.5% | 80.1% |
+| +12 h | 63.1 km | 74.7 km | 15.6% | 5.0 kt | 7.0 kt | 27.7% | 78.1% |
+| +24 h | 139.6 km | 172.4 km | 19.0% | 8.4 kt | 12.9 kt | 34.6% | 78.4% |
+
+Reproduce it from the committed predictions with `python score_dashboard_test.py`. It loads no models and refits nothing.
+
+### Validation and other basins
+
 The Indian Ocean test split was scored exactly once (Phase 10, locked 2026-10-21, see `FINAL_TEST_RUN_DONE.lock`); that run printed its metrics to the console. The numbers below come from the Phase 11 cross-basin report, [`outputs/cross_basin/report.md`](outputs/cross_basin/report.md): the Indian-Ocean-trained models scored on Indian Ocean **validation** storms and on every other basin, with no refitting.
 
 Indian Ocean validation (145 storms):
@@ -83,6 +97,7 @@ pip install -r requirements-torch.txt
 ### Warning dashboard (works from a fresh clone)
 
 ```bash
+pip install -r requirements.txt   # dashboard only, no torch needed
 ./run_dashboard.sh          # or: streamlit run app.py
 ```
 
